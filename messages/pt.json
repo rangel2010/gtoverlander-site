@@ -148,8 +148,7 @@
     "pilarComunidade": {
       "label": "03 — Comunidade",
       "titulo": "Viaje com a comunidade",
-      "desc": "Overlanders que se ajudam, compartilham rotas e mantêm a base de pontos viva.",
-      "badge": "Novidade",
+      "desc": "O GT não é só um mapa. Quem viaja com ele compartilha rotas, cadastra pontos e se ajuda na estrada.",
       "saibaMais": "Saiba mais →",
       "c1titulo": "GT Social",
       "c1desc": "Siga overlanders, descubra rotas testadas e adote roteiros completos com 1 toque.",
@@ -158,7 +157,23 @@
       "c3titulo": "GT Explorer",
       "c3desc": "Cada km vira XP, conquistas e ranking da comunidade. Quanto mais você roda, mais sobe.",
       "c4titulo": "Shopping",
-      "c4desc": "Equipamento novo e usado, guias e aluguel, de quem entende de estrada."
+      "c4desc": "Equipamento novo e usado, guias e aluguel, de quem entende de estrada.",
+      "contador": "viajantes cadastrados",
+      "c1promessa": "Encontre quem viaja parecido com você.",
+      "c1p1": "Siga overlanders e acompanhe as rotas deles",
+      "c1p2": "Adote um roteiro testado com 1 toque, e ele vira seu pra editar",
+      "c1p3": "Perfil público ou privado: você escolhe",
+      "c1imgAlt": "Tela Comunidade do GT Overlander com rotas públicas e o traçado de cada uma no mapa",
+      "c3promessa": "Sua estrada vira progresso.",
+      "c3p1": "Km rodado, ponto cadastrado e validação viram XP",
+      "c3p2": "Níveis, títulos e medalhas conforme você avança",
+      "c3p3": "Ranking de quem mais constrói a base",
+      "c3imgAlt": "Tela Sua Trilha do GT Explorer com nível, barra de XP e a lista de onde veio cada ponto",
+      "c4promessa": "O marketplace de quem viaja por terra: compre e venda equipamento overland.",
+      "c4p1": "Compre de lojas e de outros viajantes, lado a lado na mesma categoria",
+      "c4p2": "Venda o que não usa mais: qualquer pessoa com conta anuncia, sem comissão",
+      "c4p3": "Guias, expedições e aluguel de equipamento no mesmo lugar",
+      "c4imgAlt": "Vitrine do GT Shopping com as abas Loja e Serviços, busca e categorias Veículos, Camping, Cozinha e Peças"
     }
   },
   "sobre": {
@@ -243,11 +258,19 @@
       "r3t": "GT Explorer",
       "r3d": "Sua jornada vira XP, níveis, conquistas e ranking da comunidade. Cada validação, cada rota, cada quilômetro conta.",
       "r4t": "Shopping",
-      "r4d": "Produtos de lojas e usados do Desapega, serviços de guia e aluguel de equipamento. Tudo organizado por categoria, entre quem viaja por terra."
+      "r4d": "O marketplace de quem viaja por terra. Compre de lojas e de outros viajantes, venda o que não usa mais, contrate guias e alugue equipamento. Sem comissão."
     },
     "cta": {
       "titulo": "Pronto pra começar?",
       "desc": "Comece grátis. Sem cartão, sem compromisso."
+    },
+    "img": {
+      "roteirosIa": "Roteiro Ruta 40 Norte pronto no app, de La Quiaca a Mendoza, com 1.815 km, 10 dias e 8 pontos",
+      "waypoints": "Tela Meus Waypoints com pontos verificados, validações e a lista de pontos cadastrados",
+      "modoOffline": "Rota pronta no app GT Overlander com o traçado no mapa e as paradas ao longo do caminho",
+      "gtSocial": "Aba Overlanders com Descobrir e Seguindo, busca por nome ou @ e a lista de quem mais contribuiu",
+      "explorer": "Tela Sua Trilha do GT Explorer com nível, barra de XP e a lista de onde veio cada ponto",
+      "shopping": "Vitrine do GT Shopping com as abas Loja e Serviços, busca e categorias Veículos, Camping, Cozinha e Peças"
     }
   },
   "planos": {

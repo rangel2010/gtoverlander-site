@@ -24,7 +24,7 @@ export function Header() {
     { href: '/planos' as const, label: t('planos'), ptOnly: false },
     { href: '/rotas' as const, label: t('rotas'), ptOnly: true },
     { href: '/blog' as const, label: t('blog'), ptOnly: false },
-    { href: '/dicas' as const, label: t('dicas'), ptOnly: true },
+    // /dicas saiu do menu em 21/11/2026: agora redireciona pro canal do YouTube.
     { href: '/sobre' as const, label: t('sobre'), ptOnly: false },
     { href: '/empresas' as const, label: t('empresas'), ptOnly: false },
     { href: '/parcerias' as const, label: t('parcerias'), ptOnly: false },

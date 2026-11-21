@@ -50,6 +50,16 @@ const nextConfig = {
         }))
       ),
 
+      // Dicas em vídeo (21/11/2026): a página só listava os Shorts do canal e
+      // quase não trazia visita (61 aparições e 2 cliques em 3 meses). Saiu do
+      // menu, do rodapé e do sitemap; quem chegar pelo endereço antigo vai
+      // direto pro canal. O arquivo da página continua no repo, sem uso.
+      ...['', '/pt', '/en', '/es'].map((prefix) => ({
+        source: `${prefix}/dicas`,
+        destination: 'https://www.youtube.com/@gtoverlander',
+        permanent: true,
+      })),
+
       // Página 1 da paginação mora no caminho base (/blog, /blog/destinos).
       // .../pagina/1 mostrando a mesma listagem seria conteúdo duplicado.
       // Resolvido aqui, na borda: redirect() de server component devolve 307

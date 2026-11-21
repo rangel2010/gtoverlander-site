@@ -41,7 +41,6 @@ export function Footer() {
         { href: '/blog/destinos', label: tf('destinos') },
         { href: '/blog/preparacao', label: tf('preparacao') },
         { href: '/blog/vida-overlander', label: tf('vidaOverlander') },
-        { href: '/dicas', label: 'Dicas em Vídeo' },
       ],
     }] : []),
     {

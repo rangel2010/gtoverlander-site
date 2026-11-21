@@ -148,8 +148,7 @@
     "pilarComunidade": {
       "label": "03 — Community",
       "titulo": "Travel with the community",
-      "desc": "Overlanders who help each other, share routes and keep the waypoint database alive.",
-      "badge": "New",
+      "desc": "GT isn't just a map. People who travel with it share routes, add places and help each other on the road.",
       "saibaMais": "Learn more →",
       "c1titulo": "GT Social",
       "c1desc": "Follow overlanders, discover tested routes and adopt complete itineraries with 1 tap.",
@@ -158,7 +157,23 @@
       "c3titulo": "GT Explorer",
       "c3desc": "Every km becomes XP, achievements and community ranking. The more you ride, the higher you climb.",
       "c4titulo": "Shopping",
-      "c4desc": "New and used gear, guides and rentals, from people who know the road."
+      "c4desc": "New and used gear, guides and rentals, from people who know the road.",
+      "contador": "registered travelers",
+      "c1promessa": "Find people who travel the way you do.",
+      "c1p1": "Follow overlanders and keep up with their routes",
+      "c1p2": "Adopt a tested itinerary with 1 tap, and it becomes yours to edit",
+      "c1p3": "Public or private profile: your choice",
+      "c1imgAlt": "GT Overlander Community screen with public routes and each one traced on the map",
+      "c3promessa": "Your road turns into progress.",
+      "c3p1": "Kilometers driven, places added and validations become XP",
+      "c3p2": "Levels, titles and badges as you move forward",
+      "c3p3": "A ranking of who builds the database the most",
+      "c3imgAlt": "GT Explorer Your Trail screen with level, XP bar and where each point came from",
+      "c4promessa": "The marketplace for overland travelers: buy and sell overland gear.",
+      "c4p1": "Buy from shops and from other travelers, side by side in the same category",
+      "c4p2": "Sell what you don't use anymore: anyone with an account can list, no commission",
+      "c4p3": "Guides, expeditions and gear rental in the same place",
+      "c4imgAlt": "GT Shopping storefront with Shop and Services tabs, search and categories"
     }
   },
   "sobre": {
@@ -243,11 +258,19 @@
       "r3t": "GT Explorer",
       "r3d": "Your journey becomes XP, levels, achievements and community ranking. Every validation, every route, every kilometer counts.",
       "r4t": "Shopping",
-      "r4d": "Products from shops and used gear from Desapega, guide services and gear rental. All organized by category, among people who travel overland."
+      "r4d": "The marketplace for overland travelers. Buy from shops and other travelers, sell what you don't use anymore, hire guides and rent gear. No commission."
     },
     "cta": {
       "titulo": "Ready to start?",
       "desc": "Start free. No card, no commitment."
+    },
+    "img": {
+      "roteirosIa": "Ruta 40 North itinerary ready in the app, from La Quiaca to Mendoza: 1,815 km, 10 days, 8 stops",
+      "waypoints": "My Waypoints screen with verified places, validations and the list of added places",
+      "modoOffline": "Route ready in the GT Overlander app, traced on the map with stops along the way",
+      "gtSocial": "Overlanders tab with Discover and Following, search and the list of top contributors",
+      "explorer": "GT Explorer Your Trail screen with level, XP bar and where each point came from",
+      "shopping": "GT Shopping storefront with Shop and Services tabs, search and categories"
     }
   },
   "planos": {

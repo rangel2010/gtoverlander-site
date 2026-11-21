@@ -39,7 +39,7 @@ const PT_ONLY_ROUTES = [
   // preservada no repo. Recolocar aqui quando a feature voltar.
   { path: '/recursos/explorer',        changeFreq: 'monthly' as const, priority: 0.8 },
   { path: '/recursos/shopping',        changeFreq: 'monthly' as const, priority: 0.8 },
-  { path: '/dicas',                    changeFreq: 'weekly'  as const, priority: 0.7 },
+  // /dicas saiu em 21/11/2026: redireciona pro canal do YouTube (next.config.mjs).
   // Os documentos legais não moram mais aqui: cada um entra nas línguas em
   // que existe de verdade, pela ficha em lib/legal.ts (ver legalEntries abaixo).
   { path: '/demo',                     changeFreq: 'monthly' as const, priority: 0.5 },

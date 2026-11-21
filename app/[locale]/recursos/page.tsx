@@ -2,7 +2,7 @@ import { getStats } from '@/lib/stats';
 import type { Metadata } from 'next';
 import { getPageAlternates } from '@/lib/seo';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
-import { Link } from '@/i18n/navigation';
+import { CardRecurso } from '@/components/sections/card-recurso';
 import { Button } from '@/components/ui/button';
 
 export async function generateMetadata({
@@ -27,48 +27,14 @@ export async function generateMetadata({
   };
 }
 
-type FeatureStatus = 'disponivel' | 'em-breve';
-
+// 21/11/2026: os cards eram caixas só de texto. Agora cada um mostra a tela
+// do app correspondente (mesmo card da seção Comunidade da home).
 interface Feature {
   slug: string;
   titulo: string;
   desc: string;
-  status: FeatureStatus;
-}
-
-function FeatureCard({
-  f,
-  surface = 'bg',
-  emBreve,
-  saibaMais,
-}: {
-  f: Feature;
-  surface?: 'bg' | 'card';
-  emBreve: string;
-  saibaMais: string;
-}) {
-  const cardBg = surface === 'card' ? 'bg-gt-bg' : 'bg-gt-card';
-  return (
-    <Link
-      href={`/recursos/${f.slug}`}
-      className={`${cardBg} rounded-lg p-7 md:p-8 border border-gt-border hover:border-gt-orange transition-colors group relative`}
-    >
-      {f.status === 'em-breve' && (
-        <span className="absolute top-5 right-5 bg-gt-orange text-white text-[10px] font-medium uppercase tracking-wider px-2 py-1 rounded font-sans">
-          {emBreve}
-        </span>
-      )}
-      <h3 className="text-2xl md:text-3xl text-gt-text mb-3 group-hover:text-gt-orange-text transition-colors pr-24">
-        {f.titulo}
-      </h3>
-      <p className="text-sm text-gt-text-muted leading-relaxed mb-5 font-sans">
-        {f.desc}
-      </p>
-      <span className="text-gt-orange-text text-sm font-medium font-sans">
-        {saibaMais}
-      </span>
-    </Link>
-  );
+  imagem: string;
+  imgAlt: string;
 }
 
 export default async function RecursosPage({
@@ -83,19 +49,18 @@ export default async function RecursosPage({
   const tc = await getTranslations('common');
 
   const planejamento: Feature[] = [
-    { slug: 'roteiros-ia', titulo: t('planejamento.r1t'), desc: t('planejamento.r1d'), status: 'disponivel' },
-    { slug: 'waypoints', titulo: t('planejamento.r2t'), desc: t('planejamento.r2d', { paises: new Intl.NumberFormat(locale).format(stats.paises) }), status: 'disponivel' },
-    { slug: 'modo-offline', titulo: t('planejamento.r3t'), desc: t('planejamento.r3d'), status: 'disponivel' },
+    { slug: 'roteiros-ia', titulo: t('planejamento.r1t'), desc: t('planejamento.r1d'), imagem: 'celular-rota-resumo', imgAlt: t('img.roteirosIa') },
+    { slug: 'waypoints', titulo: t('planejamento.r2t'), desc: t('planejamento.r2d', { paises: new Intl.NumberFormat(locale).format(stats.paises) }), imagem: 'celular-meus-waypoints', imgAlt: t('img.waypoints') },
+    { slug: 'modo-offline', titulo: t('planejamento.r3t'), desc: t('planejamento.r3d'), imagem: 'celular-rota-mapa', imgAlt: t('img.modoOffline') },
   ];
 
   const comunidade: Feature[] = [
-    { slug: 'gt-social', titulo: t('comunidade.r1t'), desc: t('comunidade.r1d'), status: 'disponivel' },
+    { slug: 'gt-social', titulo: t('comunidade.r1t'), desc: t('comunidade.r1d'), imagem: 'celular-overlanders', imgAlt: t('img.gtSocial') },
     // r2 era o Help Overlander, desligado em 04/09/2026.
-    { slug: 'explorer', titulo: t('comunidade.r3t'), desc: t('comunidade.r3d'), status: 'disponivel' },
-    { slug: 'shopping', titulo: t('comunidade.r4t'), desc: t('comunidade.r4d'), status: 'disponivel' },
+    { slug: 'explorer', titulo: t('comunidade.r3t'), desc: t('comunidade.r3d'), imagem: 'celular-conquistas', imgAlt: t('img.explorer') },
+    { slug: 'shopping', titulo: t('comunidade.r4t'), desc: t('comunidade.r4d'), imagem: 'celular-shopping', imgAlt: t('img.shopping') },
   ];
 
-  const emBreve = t('planejamento.emBreve');
   const saibaMais = t('planejamento.saibaMais');
 
   return (
@@ -122,9 +87,18 @@ export default async function RecursosPage({
           <h2 className="text-3xl md:text-4xl text-gt-text mb-10 leading-tight">
             {t('planejamento.titulo')}
           </h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {planejamento.map((f) => (
-              <FeatureCard key={f.slug} f={f} surface="bg" emBreve={emBreve} saibaMais={saibaMais} />
+              <CardRecurso
+                key={f.slug}
+                href={`/recursos/${f.slug}`}
+                imagem={`/images/app/${f.imagem}.webp`}
+                imgAlt={f.imgAlt}
+                titulo={f.titulo}
+                promessa={f.desc}
+                saibaMais={saibaMais}
+                surface="card"
+              />
             ))}
           </div>
         </div>
@@ -138,9 +112,18 @@ export default async function RecursosPage({
           <h2 className="text-3xl md:text-4xl text-gt-text mb-10 leading-tight">
             {t('comunidade.titulo')}
           </h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {comunidade.map((f) => (
-              <FeatureCard key={f.slug} f={f} surface="card" emBreve={emBreve} saibaMais={saibaMais} />
+              <CardRecurso
+                key={f.slug}
+                href={`/recursos/${f.slug}`}
+                imagem={`/images/app/${f.imagem}.webp`}
+                imgAlt={f.imgAlt}
+                titulo={f.titulo}
+                promessa={f.desc}
+                saibaMais={saibaMais}
+                surface="bg"
+              />
             ))}
           </div>
         </div>

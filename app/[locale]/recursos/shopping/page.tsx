@@ -28,9 +28,9 @@ export async function generateMetadata({
   params: { locale: string };
 }): Promise<Metadata> {
   return {
-    title: 'Shopping',
+    title: 'Marketplace overlander: compre e venda equipamento',
     description:
-      'Equipamento de lojas e usados de viajantes, guias e aluguel de equipamento, organizados por categoria dentro do GT Overlander.',
+      'O marketplace de quem viaja por terra. Compre equipamento overland de lojas e de outros viajantes, venda o que não usa mais, contrate guias e alugue equipamento. Sem comissão.',
     alternates: getPageAlternates(locale, '/recursos/shopping', { soPt: true }),
     ...(locale !== 'pt' && { robots: { index: false, follow: false } }),
   };
@@ -104,7 +104,7 @@ export default function ShoppingPage() {
       <FeatureHero
         kicker="Shopping"
         title="Tudo o que a estrada pede, de quem entende de estrada"
-        subline="Equipamento de lojas e usados de viajantes, guias e aluguel de equipamento. Tudo junto, organizado por categoria, dentro do GT Overlander."
+        subline="O marketplace de quem viaja por terra. Compre de lojas e de outros viajantes, venda o que você não usa mais, contrate guias e alugue equipamento. Tudo organizado por categoria, dentro do GT Overlander."
         primaryCta={{ label: 'Começar grátis', href: '/baixar' }}
         secondaryCta={{ label: 'Tenho loja ou serviço', href: '/empresas' }}
       />
