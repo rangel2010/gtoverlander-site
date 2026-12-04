@@ -100,12 +100,12 @@ export async function BlogHub({ locale, page = 1 }: { locale: BlogLocale; page?:
                 <Link
                   key={p}
                   href={`/blog/${p}`}
-                  className="bg-gt-card rounded-lg p-6 border border-gt-border hover:border-gt-border-strong transition-colors group"
+                  className="bg-gt-card rounded-lg p-6 border border-gt-border border-l-4 border-l-gt-orange hover:border-gt-border-strong transition-colors group"
                 >
-                  <h3 className="font-sans text-lg font-medium text-gt-text mb-2 normal-case group-hover:text-gt-orange-text transition-colors">
+                  <h3 className="font-sans text-lg font-medium text-gt-text mb-4 normal-case group-hover:text-gt-orange-text transition-colors">
                     {t(PILLAR_KEY[p])}
                   </h3>
-                  <span className="text-gt-orange-text text-sm font-medium font-sans">
+                  <span className="inline-flex items-center justify-center border border-gt-border-strong text-gt-text font-semibold text-sm px-5 py-2.5 rounded-md font-sans">
                     {t('verArtigos')}
                   </span>
                 </Link>
