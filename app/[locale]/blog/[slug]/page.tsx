@@ -562,12 +562,7 @@ export default async function PostPage({ params }: PageProps) {
               <div className="mt-10">{cartaoRotas}</div>
             )}
 
-            {layoutNovo && (
-              <BlocoApp
-                titulo="Leva essa viagem no bolso"
-                frase="O GT Overlander monta o trajeto a partir do que você escreve, com as paradas, os postos do caminho e o mapa offline pra quando o sinal acabar."
-              />
-            )}
+            {layoutNovo && <BlocoApp pilar={post.category} />}
 
             <ShareButtons
               url={shareUrl}

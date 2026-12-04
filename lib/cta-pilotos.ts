@@ -40,93 +40,93 @@ export const PILOTOS: Record<string, PilotoCta> = {
   // credibilidade dos outros.
 
   // --- Radar: onde parar, o que tem por perto ---
-  'carro-quebrou-na-estrada-o-que-fazer': {
+'carro-quebrou-na-estrada-o-que-fazer': {
     variante: 'radar',
     antesDe: 'O que mais quebra e como evitar',
     posicao: 'apos-quem-chamar',
     titulo: 'Parado e sem saber o que tem por perto?',
     frase:
-      'O Radar do GT mostra os postos e pontos de apoio mais próximos de onde você está, com o que outros viajantes já contaram sobre cada um.',
-    botao: 'Ver o que tem por perto',
-    destino: '/recursos/waypoints',
+      'O Radar do GT mostra os postos e pontos de apoio mais próximos de onde você está, com o que outros viajantes já contaram sobre cada um. Vem junto no app, de graça.',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'dormir-posto-de-gasolina': {
+'dormir-posto-de-gasolina': {
     variante: 'radar',
     antesDe: 'Quando não vale dormir em posto',
     posicao: 'apos-onde-estacionar',
     titulo: 'Achar o posto certo antes de escurecer',
     frase:
-      'O Radar do GT mostra postos, campings e áreas de descanso no seu caminho, com o que outros viajantes contaram de cada um.',
-    botao: 'Ver pontos no meu caminho',
-    destino: '/recursos/waypoints',
+      'O Radar do GT mostra postos, campings e áreas de descanso no seu caminho, com o relato de quem já parou ali. Vem junto no app, de graça.',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'como-tomar-banho-na-estrada-viajando-de-carro': {
+'como-tomar-banho-na-estrada-viajando-de-carro': {
     variante: 'radar',
     antesDe: 'Chuveiro portátil: o que cada tipo resolve',
     posicao: 'apos-onde-tomar-banho',
     titulo: 'Onde dá banho no seu caminho',
     frase:
-      'O Radar do GT mostra postos, campings e áreas de descanso perto de você, com o que outros viajantes contaram sobre a estrutura de cada um.',
-    botao: 'Ver pontos perto de mim',
-    destino: '/recursos/waypoints',
+      'O Radar do GT mostra postos, campings e áreas de descanso perto de você, com o que outros viajantes contaram sobre a estrutura de cada um. Vem junto no app, de graça.',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'morar-dentro-do-carro-o-que-diz-a-lei': {
+'morar-dentro-do-carro-o-que-diz-a-lei': {
     variante: 'radar',
     antesDe: 'A rotina, que é o que realmente decide',
     posicao: 'apos-o-endereco',
     titulo: 'A pergunta de todo fim de tarde',
     frase:
       'Onde parar hoje é a decisão que mais pesa nessa rotina. O Radar do GT mostra postos, campings e áreas de descanso perto de você, com o relato de quem já parou ali.',
-    botao: 'Ver pontos perto de mim',
-    destino: '/recursos/waypoints',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'carro-superaquecendo-na-estrada-o-que-fazer': {
+'carro-superaquecendo-na-estrada-o-que-fazer': {
     variante: 'radar',
     antesDe: 'O que evita quase tudo isso',
     posicao: 'apos-o-que-fazer',
     titulo: 'Esfriou. E agora, até onde dá pra ir?',
     frase:
-      'Depois que a temperatura baixa, a dúvida é onde parar de novo. O Radar do GT mostra os postos e pontos de apoio mais próximos no seu caminho.',
-    botao: 'Ver o que tem por perto',
-    destino: '/recursos/waypoints',
+      'Depois que a temperatura baixa, a dúvida é onde parar de novo. O Radar do GT mostra os postos e pontos de apoio mais próximos no seu caminho. Vem junto no app.',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
 
   // --- Copiloto: montar a viagem ---
-  'como-planejar-viagem-overland-america-do-sul': {
+'como-planejar-viagem-overland-america-do-sul': {
     variante: 'copiloto',
     antesDe: 'Etapa 4: Preparativos práticos',
     posicao: 'apos-desenhar-o-caminho',
     titulo: 'As três primeiras etapas, de uma vez',
     frase:
       'Descreva a viagem em uma frase e o Copiloto do GT devolve o trajeto montado, com as paradas e o contexto de cada trecho. Dá pra ajustar depois, parada por parada.',
-    botao: 'Montar meu roteiro',
+    botao: 'Baixar o app grátis',
     destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'orcamento-viagem-overland-quanto-custa-america-do-sul': {
+'orcamento-viagem-overland-quanto-custa-america-do-sul': {
     variante: 'copiloto',
     antesDe: 'Cuidados práticos pra não estourar',
     posicao: 'apos-categoria-por-categoria',
     titulo: 'A conta começa nos dias e nos quilômetros',
     frase:
       'Antes de somar gasto é preciso saber quantos dias e quantos quilômetros são. Descreva a viagem pro Copiloto do GT e ele devolve o trajeto com as etapas, que é a base de qualquer orçamento.',
-    botao: 'Montar meu roteiro',
+    botao: 'Baixar o app grátis',
     destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
-  'quantos-km-por-dia-viagem-de-carro': {
+'quantos-km-por-dia-viagem-de-carro': {
     variante: 'copiloto',
     antesDe: 'Perguntas frequentes',
     posicao: 'apos-o-por-do-sol',
     titulo: 'Quer ver isso aplicado à sua viagem?',
     frase:
       'O Copiloto do GT monta o trajeto dividido em etapas, com estimativa de tempo por trecho, já contando que o dia real rende menos que o do mapa.',
-    botao: 'Montar meu roteiro',
+    botao: 'Baixar o app grátis',
     destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
@@ -134,7 +134,7 @@ export const PILOTOS: Record<string, PilotoCta> = {
   // 04/12/2026: entra junto com o layout novo (lib/layout-piloto.ts). O cartão
   // do topo sai, porque o índice de tópicos ocupa esse lugar e a medição do
   // piloto diz que o cartão rende mais depois da resposta.
-  'carretera-austral-de-carro-roteiro-completo': {
+'carretera-austral-de-carro-roteiro-completo': {
     variante: 'rota',
     antesDe: 'Veículo, estrada e o que preparar',
     posicao: 'apos-as-duas-versoes',
@@ -142,7 +142,7 @@ export const PILOTOS: Record<string, PilotoCta> = {
     botao: 'Ver a rota da Carretera',
     cartaoRotaTopo: 'ocultar',
   },
-  'pedagios-uruguai-como-passar': {
+'pedagios-uruguai-como-passar': {
     variante: 'rota',
     antesDe: 'Onde estão os pedágios que importam',
     posicao: 'apos-resposta',
@@ -150,26 +150,26 @@ export const PILOTOS: Record<string, PilotoCta> = {
     botao: 'Ver a rota do Uruguai',
     cartaoRotaTopo: 'ocultar',
   },
-  'rota-biker-monumentos-mototurismo-brasil': {
+'rota-biker-monumentos-mototurismo-brasil': {
     variante: 'copiloto',
     antesDe: 'Por que isso importa pro mototurismo brasileiro',
     posicao: 'apos-roteiro',
     titulo: 'Quer juntar carimbos numa viagem só?',
     frase:
       'Conte ao Copiloto do GT de onde você sai e por quais cidades quer passar: ele monta o trajeto e você adiciona as paradas do caminho.',
-    botao: 'Planejar meu passeio de moto',
+    botao: 'Baixar o app grátis',
     destino: '/baixar',
     cartaoRotaTopo: 'fim',
   },
-  'dormir-dentro-do-carro-e-seguro-o-que-diz-a-lei': {
+'dormir-dentro-do-carro-e-seguro-o-que-diz-a-lei': {
     variante: 'radar',
     antesDe: 'Perguntas frequentes',
     posicao: 'apos-onde-parar',
     titulo: 'Onde parar esta noite?',
     frase:
-      'O Radar do GT mostra postos, campings e áreas de descanso perto de você, com o que outros viajantes já contaram sobre cada lugar.',
-    botao: 'Ver pontos perto de mim',
-    destino: '/recursos/waypoints',
+      'O Radar do GT mostra postos, campings e áreas de descanso perto de você, com o que outros viajantes já contaram sobre cada lugar. Vem junto no app, de graça.',
+    botao: 'Baixar o app grátis',
+    destino: '/baixar',
     cartaoRotaTopo: 'manter',
   },
 };
