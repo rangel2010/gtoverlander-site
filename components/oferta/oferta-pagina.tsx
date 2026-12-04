@@ -83,8 +83,11 @@ function Contagem({ agora }: { agora: number | null }) {
       className="flex items-center justify-between gap-4 rounded-2xl border px-5 py-4 bg-[#1b3a2a]"
       style={{ borderColor: LARANJA }}
     >
-      <span className="font-sans text-[#f3efe6] text-base md:text-lg">⏳ A oferta termina em</span>
-      <span className="font-sans font-extrabold tabular-nums text-2xl md:text-4xl" style={{ color: LARANJA }}>
+      <span className="font-sans text-[#f3efe6] text-base md:text-lg whitespace-nowrap">
+        ⏳ <span className="sm:hidden">Termina em</span>
+        <span className="hidden sm:inline">A oferta termina em</span>
+      </span>
+      <span className="font-sans font-extrabold tabular-nums whitespace-nowrap text-[1.6rem] sm:text-3xl md:text-4xl" style={{ color: LARANJA }}>
         {texto}
       </span>
     </div>
@@ -109,12 +112,12 @@ function Precos() {
             </span>
           )}
           <p className="text-right font-sans text-sm text-[#f3efe6]/60 line-through">{p.de}</p>
-          <div className="flex items-end justify-between gap-3">
+          <div className="flex flex-wrap items-end justify-between gap-x-3 gap-y-1">
             <span className="font-display uppercase text-3xl md:text-4xl" style={{ color: p.destaque ? '#ee8a55' : '#f3efe6' }}>
               {p.nome}
             </span>
-            <span className="flex items-baseline gap-2">
-              <span className="font-sans font-extrabold text-[#f3efe6] text-3xl md:text-4xl tracking-tight">{p.por}</span>
+            <span className="flex items-baseline gap-2 whitespace-nowrap">
+              <span className="font-sans font-extrabold text-[#f3efe6] text-3xl md:text-4xl lg:text-[2rem] xl:text-4xl tracking-tight">{p.por}</span>
               <span className="font-sans text-sm text-[#f3efe6]/70 whitespace-nowrap">no 1º ano</span>
             </span>
           </div>
@@ -315,7 +318,7 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
       {encerrada ? (
         <Encerrada />
       ) : (
-        <div className="max-w-6xl mx-auto px-5 md:px-10 py-8 md:py-14">
+        <div className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-14">
           <div className="grid lg:grid-cols-[1.35fr_1fr] gap-8 lg:gap-14">
             {/* Coluna da oferta */}
             <div className="space-y-6">
