@@ -10,15 +10,22 @@
  * converte 17,3% e artigo do blog 3,9%. O artigo não precisa vender o app,
  * precisa entregar o leitor pra página de rota, que já vende.
  *
- * Enquanto esta lista tiver endereços, o layout vale SÓ pra eles. Esvaziar a
- * lista e trocar por `() => true` libera pra todos os artigos em português.
+ * 04/12/2026, tarde: propagado para TODOS os artigos em português, depois de
+ * conferir o piloto no ar na Carretera Austral (índice com as 6 âncoras
+ * batendo, atalhos apontando certo, cartão do meio no lugar, CTA final na
+ * frente da newsletter).
+ *
+ * Para voltar ao piloto, é só devolver o corpo de temLayoutNovo para
+ * `locale === 'pt' && PILOTO_LAYOUT.has(slug)`.
  */
 const PILOTO_LAYOUT = new Set<string>([
   'carretera-austral-de-carro-roteiro-completo',
 ]);
 
 export function temLayoutNovo(slug: string, locale: string): boolean {
-  return locale === 'pt' && PILOTO_LAYOUT.has(slug);
+  // PILOTO_LAYOUT fica guardado para poder voltar atrás em um artigo só.
+  void PILOTO_LAYOUT;
+  return locale === 'pt';
 }
 
 /** Endereço de âncora a partir do texto do título. Igual no índice e no H2. */

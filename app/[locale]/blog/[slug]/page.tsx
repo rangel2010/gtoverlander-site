@@ -483,7 +483,13 @@ export default async function PostPage({ params }: PageProps) {
               <IndiceTopicos
                 topicos={topicos}
                 artigo={post.slug}
-                rotaHref={rotasProntas[0] ? `/rotas/${rotasProntas[0].rota.slug}` : undefined}
+                // O atalho da rota só entra quando o cartão de rota NÃO está no
+                // topo: senão o mesmo link apareceria duas vezes, coladinho.
+                rotaHref={
+                  rotasProntas[0] && cartaoRotaTopo !== 'manter'
+                    ? `/rotas/${rotasProntas[0].rota.slug}`
+                    : undefined
+                }
                 rotaTexto={rotasProntas[0] ? 'Ver a rota completa' : undefined}
               />
             )}
