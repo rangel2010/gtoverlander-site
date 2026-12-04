@@ -80,14 +80,14 @@ function Contagem({ agora }: { agora: number | null }) {
   }
   return (
     <div
-      className="flex items-center justify-between gap-4 rounded-2xl border px-5 py-4 bg-[#1b3a2a]"
+      className="flex items-center justify-between gap-3 rounded-2xl border px-4 sm:px-5 py-4 bg-[#1b3a2a]"
       style={{ borderColor: LARANJA }}
     >
-      <span className="font-sans text-[#f3efe6] text-base md:text-lg whitespace-nowrap">
+      <span className="font-sans text-[#f3efe6] text-[clamp(0.85rem,4vw,1rem)] md:text-lg whitespace-nowrap">
         ⏳ <span className="sm:hidden">Termina em</span>
         <span className="hidden sm:inline">A oferta termina em</span>
       </span>
-      <span className="font-sans font-extrabold tabular-nums whitespace-nowrap text-[1.6rem] sm:text-3xl md:text-4xl" style={{ color: LARANJA }}>
+      <span className="font-sans font-extrabold tabular-nums whitespace-nowrap text-[clamp(1.15rem,6.4vw,1.6rem)] sm:text-3xl md:text-4xl" style={{ color: LARANJA }}>
         {texto}
       </span>
     </div>
@@ -100,7 +100,7 @@ function Precos() {
       {OFERTA_PLANOS.map((p) => (
         <div
           key={p.nome}
-          className={`relative rounded-2xl px-6 pt-6 pb-5 bg-[#1b3a2a] ${p.destaque ? 'border-2' : 'border border-[#2a4a35]'}`}
+          className={`relative rounded-2xl px-5 sm:px-6 pt-6 pb-5 bg-[#1b3a2a] ${p.destaque ? 'border-2' : 'border border-[#2a4a35]'}`}
           style={p.destaque ? { borderColor: LARANJA } : undefined}
         >
           {p.destaque && (
@@ -117,7 +117,7 @@ function Precos() {
               {p.nome}
             </span>
             <span className="flex items-baseline gap-2 whitespace-nowrap">
-              <span className="font-sans font-extrabold text-[#f3efe6] text-3xl md:text-4xl lg:text-[2rem] xl:text-4xl tracking-tight">{p.por}</span>
+              <span className="font-sans font-extrabold text-[#f3efe6] text-[clamp(1.5rem,8vw,1.875rem)] md:text-4xl lg:text-[2rem] xl:text-4xl tracking-tight">{p.por}</span>
               <span className="font-sans text-sm text-[#f3efe6]/70 whitespace-nowrap">no 1º ano</span>
             </span>
           </div>
@@ -165,15 +165,15 @@ function Codigo() {
     }
   }
   return (
-    <div className="rounded-2xl border-2 border-dashed px-5 py-5 bg-[#1f2418] flex items-center justify-between gap-4" style={{ borderColor: LARANJA }}>
+    <div className="rounded-2xl border-2 border-dashed px-4 sm:px-5 py-5 bg-[#1f2418] flex items-center justify-between gap-3" style={{ borderColor: LARANJA }}>
       <div className="min-w-0">
         <Kicker>Seu código</Kicker>
-        <p className="font-sans font-extrabold text-[#f3efe6] text-3xl md:text-4xl tracking-[0.06em] mt-1 select-all">{OFERTA_CODIGO}</p>
+        <p className="font-sans font-extrabold text-[#f3efe6] text-[clamp(1.1rem,6vw,1.875rem)] md:text-4xl tracking-[0.03em] mt-1 select-all">{OFERTA_CODIGO}</p>
       </div>
       <button
         type="button"
         onClick={copiar}
-        className="shrink-0 rounded-full bg-[#f3efe6] text-[#122E1F] font-sans font-bold px-5 py-3 hover:opacity-90 transition-opacity"
+        className="shrink-0 rounded-full bg-[#f3efe6] text-[#122E1F] font-sans font-bold px-4 sm:px-5 py-3 hover:opacity-90 transition-opacity"
         aria-live="polite"
       >
         {copiado ? 'Copiado!' : 'Copiar'}
@@ -319,14 +319,14 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
         <Encerrada />
       ) : (
         <div className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-14">
-          <div className="grid lg:grid-cols-[1.35fr_1fr] gap-8 lg:gap-14">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_1fr] gap-8 lg:gap-14">
             {/* Coluna da oferta */}
-            <div className="space-y-6">
+            <div className="space-y-6 min-w-0">
               <Logo />
               <Kicker>Oferta de fim de ano</Kicker>
-              <h1 className="font-display uppercase text-[#f3efe6] leading-[1.02] text-[3.4rem] sm:text-6xl lg:text-7xl">
+              <h1 className="font-display uppercase text-[#f3efe6] leading-[1.02] text-[clamp(2.4rem,14vw,3.4rem)] sm:text-6xl lg:text-7xl">
                 Seu ano na estrada com
-                <span className="block mt-2 text-[5.2rem] sm:text-8xl lg:text-[9.5rem] leading-none" style={{ color: LARANJA }}>
+                <span className="block mt-2 text-[clamp(3.6rem,22vw,5.2rem)] sm:text-8xl lg:text-[9.5rem] leading-none" style={{ color: LARANJA }}>
                   40% OFF
                 </span>
               </h1>
@@ -338,7 +338,7 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
             </div>
 
             {/* Coluna de ação */}
-            <div className="space-y-6 lg:pt-4">
+            <div className="space-y-6 lg:pt-4 min-w-0">
               {aparelho === 'computador' && <QrCelular />}
               <Codigo />
               {aparelho === null ? (
