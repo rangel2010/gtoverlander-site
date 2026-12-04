@@ -46,6 +46,21 @@ function posicaoDo(a: HTMLAnchorElement): string {
   return 'pagina';
 }
 
+/** utm_source, utm_medium e utm_campaign do endereço atual, se houver. */
+function utmsDaPagina(): Record<string, string> {
+  const out: Record<string, string> = {};
+  try {
+    const p = new URLSearchParams(window.location.search);
+    for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) {
+      const v = p.get(k);
+      if (v) out[k] = v.slice(0, 60);
+    }
+  } catch {
+    // sem parâmetros
+  }
+  return out;
+}
+
 export function RastreioLoja() {
   useEffect(() => {
     function aoClicar(e: MouseEvent) {
@@ -92,6 +107,8 @@ export function RastreioLoja() {
           origem_artigo: origem.artigo,
           origem_cta: origem.cta,
           origem_posicao: origem.pos,
+          // utm_* da página (ex.: /oferta?utm_source=instagram), pra separar canais (04/12/2026).
+          ...utmsDaPagina(),
           transport_type: 'beacon',
         });
       }
