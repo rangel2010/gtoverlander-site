@@ -6,7 +6,7 @@ import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import { Headphones } from 'lucide-react';
+import { Headphones, Map as MapIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ShareButtons } from '@/components/blog/share-buttons';
 import {
@@ -30,6 +30,7 @@ import {
   DEFAULT_AUTHOR_BIO, postModifiedAt } from '@/lib/seo';
 import { getTranslations } from 'next-intl/server';
 import { getRotasDoArtigo, getFichaRota, cidade } from '@/lib/rotas';
+import type { FichaRota } from '@/lib/rotas';
 import { MAPAS, MARCA_MAPA, getPontosMapa } from '@/lib/mapas';
 import { MapaPontos } from '@/components/blog/mapa-pontos';
 import { CtaContextual } from '@/components/blog/cta-contextual';
@@ -372,36 +373,82 @@ export default async function PostPage({ params }: PageProps) {
       if (d2) { [depoisA, depoisB] = d2; ctaNoDepois = true; }
     }
   }
+  // Cartão de rota (desenhos A + D, escolhidos pelo Rangel em 04/12/2026).
+  //
+  // Era o quadro mais apagado dos três e manda pra página que converte 17,3%
+  // na busca orgânica, contra 3,9% do artigo. Estava invertido. Agora ele
+  // ganha a barra laranja da família, o emoji virou ícone de verdade e o link
+  // sublinhado virou botão.
+  //
+  // D é o caso de VÁRIAS rotas, que deixou de ser hipótese em 04/12: o artigo
+  // "O que é obrigatório na Argentina" passou a servir as três rotas da Ruta
+  // 40. Empilhar três cartões A seria uma parede; vira lista com um "Ver" por
+  // linha.
+  const linhaDados = (ficha: FichaRota) =>
+    [
+      `${cidade(ficha.origem.nome)} → ${cidade(ficha.destino.nome)}`,
+      `${ficha.km.toLocaleString('pt-BR')} km`,
+      ficha.dias ? `${ficha.dias} ${ficha.dias === 1 ? 'dia' : 'dias'}` : null,
+      ficha.paradas?.length ? `${ficha.paradas.length} paradas` : null,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+
+  const kickerRotas = (
+    <p className="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-gt-orange-text mb-3 font-sans">
+      <MapIcon size={14} aria-hidden="true" />
+      {rotasProntas.length > 1
+        ? `${rotasProntas.length} rotas prontas no app`
+        : 'Rota pronta no app'}
+    </p>
+  );
+
   const cartaoRotas = (
-              <aside
-                className="mb-10 bg-gt-card border border-gt-border rounded-lg p-5 font-sans"
-                aria-label="Rota pronta no GT Overlander"
-              >
-                <p className="text-sm font-semibold text-gt-text mb-3">
-                  🗺️ {rotasProntas.length > 1 ? 'Essa viagem tem rotas prontas' : 'Essa viagem tem rota pronta'} no GT Overlander
+    <aside
+      className="mb-10 bg-gt-card border border-gt-border border-l-4 border-l-gt-orange rounded-lg p-5 md:p-6 font-sans"
+      aria-label="Rota pronta no GT Overlander"
+    >
+      {kickerRotas}
+
+      {rotasProntas.length === 1 ? (
+        <>
+          <p className="text-[17px] font-medium text-gt-text leading-snug mb-1.5">
+            {rotasProntas[0].rota.titulo || rotasProntas[0].ficha!.titulo}
+          </p>
+          <p className="text-sm text-gt-text-muted mb-5">
+            {linhaDados(rotasProntas[0].ficha!)}
+          </p>
+          <Link
+            href={`/rotas/${rotasProntas[0].rota.slug}`}
+            className="inline-flex items-center justify-center bg-gt-orange text-white font-semibold text-sm px-6 py-3 rounded-md hover:opacity-90 transition-opacity no-underline"
+          >
+            Ver a rota parada por parada
+          </Link>
+        </>
+      ) : (
+        <ul className="list-none p-0 m-0 border-t border-gt-border">
+          {rotasProntas.map(({ rota, ficha }) => (
+            <li
+              key={rota._id}
+              className="flex items-center justify-between gap-4 py-3 border-b border-gt-border last:border-b-0"
+            >
+              <div className="min-w-0">
+                <p className="text-[15px] font-medium text-gt-text leading-snug">
+                  {rota.titulo || ficha!.titulo}
                 </p>
-                <ul className="grid gap-2">
-                  {rotasProntas.map(({ rota, ficha }) => (
-                    <li key={rota._id}>
-                      <Link
-                        href={`/rotas/${rota.slug}`}
-                        className="group flex flex-wrap items-baseline gap-x-2 gap-y-1 rounded-md px-3 py-2 -mx-3 hover:bg-gt-card-hover transition-colors"
-                      >
-                        <span className="text-gt-text font-medium group-hover:text-gt-orange-text">
-                          {rota.titulo || ficha!.titulo}
-                        </span>
-                        <span className="text-sm text-gt-text-muted">
-                          {cidade(ficha!.origem.nome)} → {cidade(ficha!.destino.nome)} · {ficha!.km.toLocaleString('pt-BR')} km
-                          {ficha!.dias ? ` · ${ficha!.dias} ${ficha!.dias === 1 ? 'dia' : 'dias'}` : ''}
-                        </span>
-                        <span className="text-sm text-gt-orange-text font-medium underline underline-offset-2">
-                          Ver a rota parada por parada →
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </aside>
+                <p className="text-[13px] text-gt-text-muted">{linhaDados(ficha!)}</p>
+              </div>
+              <Link
+                href={`/rotas/${rota.slug}`}
+                className="flex-shrink-0 inline-flex items-center justify-center border border-gt-border-strong text-gt-orange-text font-semibold text-sm px-5 py-2.5 rounded-md hover:bg-gt-card-hover transition-colors no-underline"
+              >
+                Ver
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </aside>
   );
 
   const coverUrl = urlForImage(post.coverImage)
