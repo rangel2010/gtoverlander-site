@@ -634,9 +634,13 @@ export default async function PostPage({ params }: PageProps) {
               </div>
             )}
 
-            {/* Sobre o autor: reforço de E-E-A-T, usa authorBio do post ou a bio padrão */}
+            {/* Sobre o autor: reforço de E-E-A-T, usa authorBio do post ou a bio padrão.
+                04/12/2026: padronizado na mesma família dos outros quadros do artigo
+                (barra laranja, mesmo padding, mesmo kicker, link virou botão). O botão
+                é VAZADO de propósito: a bio é credibilidade, não oferta, e o botão cheio
+                está reservado pra rota, que é a oferta mais forte da página. */}
             <div className="mt-10 pt-8 border-t border-gt-border">
-              <div className="flex items-start gap-4 bg-gt-card border border-gt-border rounded-lg p-5">
+              <div className="flex items-start gap-4 bg-gt-card border border-gt-border border-l-4 border-l-gt-orange rounded-lg p-5 md:p-6">
                 <div className="relative w-14 h-14 rounded-full overflow-hidden flex-shrink-0">
                   <Image
                     src="/images/rangel.png"
@@ -647,20 +651,20 @@ export default async function PostPage({ params }: PageProps) {
                   />
                 </div>
                 <div>
-                  <p className="text-xs uppercase tracking-wider text-gt-text-muted mb-1 font-sans">
+                  <p className="text-[11px] uppercase tracking-[0.18em] text-gt-text-muted mb-2 font-sans">
                     Escrito por
                   </p>
-                  <p className="font-sans text-base font-medium text-gt-text mb-1 normal-case">
+                  <p className="font-sans text-lg font-medium text-gt-text mb-2 normal-case">
                     {post.authorName}
                   </p>
-                  <p className="text-sm text-gt-text-muted leading-relaxed font-sans mb-2">
+                  <p className="text-sm text-gt-text-muted leading-relaxed font-sans mb-5">
                     {post.authorBio || DEFAULT_AUTHOR_BIO}
                   </p>
                   <Link
                     href="/sobre"
-                    className="text-sm text-gt-orange-text hover:underline font-sans"
+                    className="inline-flex items-center justify-center border border-gt-border-strong text-gt-text font-semibold text-sm px-5 py-2.5 rounded-md hover:bg-gt-card-hover transition-colors no-underline font-sans"
                   >
-                    Conheça mais sobre o Rangel →
+                    Conheça mais sobre o Rangel
                   </Link>
                 </div>
               </div>
