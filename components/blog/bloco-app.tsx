@@ -21,6 +21,22 @@ import { BotaoBaixar } from '@/components/rotas/botao-baixar';
  *    carro?" e "Carro superaquecendo", onde não existe viagem nenhuma. Foi
  *    escrito pensando em artigo de destino e aplicado em tudo.
  *
+ * 04/12, terceira versão, refinamento do Rangel em cima do pilar preparação:
+ * ele leu o artigo do Passaporte Rota Biker e o rodapé dizia "na hora que
+ * acontecer", que não falava de nada relacionado. O pilar junta dois tipos
+ * bem diferentes de artigo — "o que fazer quando dá errado" (carro quebrou,
+ * superaquecendo, atolou) e "o que resolver antes de sair" (passaporte,
+ * documentos, seguro, o que levar) — e o texto só servia ao primeiro.
+ *
+ * A saída foi dele: trocar o TEMPO do verbo. "Se acontecer" em vez de "quando
+ * acontecer" transforma a frase em preparo e não em acidente, e aí ela serve
+ * aos 35 artigos do pilar.
+ *
+ * O rodapé puxa pro MAPA BAIXADO e pro preparo; o cartão de Radar no meio do
+ * texto, nos 5 artigos que têm um, puxa pro "o que tem por perto AGORA". Foi
+ * de propósito: se os dois dissessem a mesma coisa, viraria eco na mesma
+ * página.
+ *
  * O princípio dos três textos: amarrar no que a pessoa ACABOU de ler. "Do
  * artigo pro roteiro" e "o que você acabou de ler vale na estrada" só fazem
  * sentido ali, no fim daquele texto — e é isso que separa de propaganda.
@@ -34,9 +50,9 @@ const TEXTO: Record<Pilar, { titulo: string; frase: string }> = {
       'O GT transforma o que você acabou de ler num roteiro de verdade, com as paradas no mapa e as distâncias entre elas. Dá pra ajustar tudo antes de sair.',
   },
   preparacao: {
-    titulo: 'Na hora que acontecer, tá no bolso',
+    titulo: 'Imprevisto não avisa',
     frase:
-      'O que você acabou de ler vale na estrada, não em casa. O GT mostra os pontos de apoio mais próximos e funciona com o mapa baixado, mesmo sem sinal.',
+      'Antes de sair, baixe o mapa da região e leve o trajeto no celular. Se acontecer alguma coisa no caminho, você já sabe o que tem por perto, mesmo sem sinal.',
   },
   'vida-overlander': {
     titulo: 'Onde parar hoje',
