@@ -28,6 +28,17 @@ export interface PilotoCta {
 }
 
 export const PILOTOS: Record<string, PilotoCta> = {
+  // 04/12/2026: entra junto com o layout novo (lib/layout-piloto.ts). O cartão
+  // do topo sai, porque o índice de tópicos ocupa esse lugar e a medição do
+  // piloto diz que o cartão rende mais depois da resposta.
+  'carretera-austral-de-carro-roteiro-completo': {
+    variante: 'rota',
+    antesDe: 'Veículo, estrada e o que preparar',
+    posicao: 'apos-as-duas-versoes',
+    titulo: 'Vai rodar a Carretera Austral?',
+    botao: 'Ver a rota da Carretera',
+    cartaoRotaTopo: 'ocultar',
+  },
   'pedagios-uruguai-como-passar': {
     variante: 'rota',
     antesDe: 'Onde estão os pedágios que importam',

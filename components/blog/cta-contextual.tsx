@@ -15,6 +15,42 @@ const ICONE: Record<VarianteCta, string> = { rota: '🗺️', copiloto: '🧭', 
 
 type Gtag = (...args: unknown[]) => void;
 
+/**
+ * Guarda de onde veio o clique e avisa o GA4. Usado pelo cartão daqui e pelos
+ * atalhos do índice de tópicos, pra os dois mandarem o mesmo formato e darem
+ * pra comparar depois (qual posição converte, e se uma rouba clique da outra).
+ *
+ * A origem fica na memória da aba; o RastreioLoja lê ela quando a pessoa
+ * clica numa loja mais adiante, mesmo passando antes pelo /baixar.
+ */
+export function registrarOrigem({
+  artigo,
+  cta,
+  posicao,
+  destino,
+}: {
+  artigo: string;
+  cta: string;
+  posicao: string;
+  destino: string;
+}) {
+  try {
+    sessionStorage.setItem('gt-origem', JSON.stringify({ artigo, cta, pos: posicao }));
+  } catch {
+    // sem sessionStorage: segue sem a origem
+  }
+  const gtag = (window as unknown as { gtag?: Gtag }).gtag;
+  if (typeof gtag === 'function') {
+    gtag('event', 'cta_contextual', {
+      artigo,
+      variante: cta,
+      posicao,
+      destino,
+      transport_type: 'beacon',
+    });
+  }
+}
+
 export function CtaContextual({
   variante,
   artigo,
@@ -33,22 +69,7 @@ export function CtaContextual({
   href: string;
 }) {
   function aoClicar() {
-    const origem = { artigo, cta: variante, pos: posicao };
-    try {
-      sessionStorage.setItem('gt-origem', JSON.stringify(origem));
-    } catch {
-      // sem sessionStorage: segue sem a origem
-    }
-    const gtag = (window as unknown as { gtag?: Gtag }).gtag;
-    if (typeof gtag === 'function') {
-      gtag('event', 'cta_contextual', {
-        artigo,
-        variante,
-        posicao,
-        destino: href,
-        transport_type: 'beacon',
-      });
-    }
+    registrarOrigem({ artigo, cta: variante, posicao, destino: href });
   }
 
   return (

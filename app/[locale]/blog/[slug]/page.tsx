@@ -34,6 +34,9 @@ import { MAPAS, MARCA_MAPA, getPontosMapa } from '@/lib/mapas';
 import { MapaPontos } from '@/components/blog/mapa-pontos';
 import { CtaContextual } from '@/components/blog/cta-contextual';
 import { PILOTOS, dividirAntesDoTitulo } from '@/lib/cta-pilotos';
+import { temLayoutNovo, topicosDoCorpo, slugDeTitulo } from '@/lib/layout-piloto';
+import { IndiceTopicos } from '@/components/blog/indice-topicos';
+import { BlocoApp } from '@/components/blog/bloco-app';
 
 interface PageProps {
   params: { slug: string; locale: string };
@@ -130,14 +133,25 @@ function formatDate(iso: string, locale = 'pt') {
 }
 
 // Componentes customizados pra renderizar markdown com a paleta GT
+/** Texto puro de dentro de um título, pra montar a âncora do índice. */
+function textoDosFilhos(n: React.ReactNode): string {
+  if (n === null || n === undefined || typeof n === 'boolean') return '';
+  if (typeof n === 'string' || typeof n === 'number') return String(n);
+  if (Array.isArray(n)) return n.map(textoDosFilhos).join('');
+  const filho = (n as { props?: { children?: React.ReactNode } }).props?.children;
+  return filho === undefined ? '' : textoDosFilhos(filho);
+}
+
 const markdownComponents = {
   // "# " no corpo do post vira H2: a página já tem o H1 (o título do post).
   // Onze posts antigos começam o texto com um "# título" e ficavam com dois H1.
+  // O id vem do mesmo cálculo do índice de tópicos (lib/layout-piloto.ts), e
+  // o scroll-mt deixa o título visível quando a âncora salta até ele.
   h1: ({ children }: { children?: React.ReactNode }) => (
-    <h2 className="text-3xl md:text-4xl text-gt-text mt-12 mb-6">{children}</h2>
+    <h2 id={slugDeTitulo(textoDosFilhos(children))} className="scroll-mt-24 text-3xl md:text-4xl text-gt-text mt-12 mb-6">{children}</h2>
   ),
   h2: ({ children }: { children?: React.ReactNode }) => (
-    <h2 className="text-2xl md:text-3xl text-gt-text mt-12 mb-5">{children}</h2>
+    <h2 id={slugDeTitulo(textoDosFilhos(children))} className="scroll-mt-24 text-2xl md:text-3xl text-gt-text mt-12 mb-5">{children}</h2>
   ),
   h3: ({ children }: { children?: React.ReactNode }) => (
     <h3 className="font-sans text-xl font-medium text-gt-text mt-8 mb-4 normal-case">
@@ -299,6 +313,33 @@ export default async function PostPage({ params }: PageProps) {
     : [post.body, ''];
 
   // Pilotos da ponte blog → app (08/11/2026): cartão depois da resposta, só em PT.
+  // Layout novo do artigo (04/12/2026): índice de tópicos, bloco do app no fim
+  // da leitura e CTA final na frente da newsletter. Por enquanto só na lista
+  // de pilotos de lib/layout-piloto.ts.
+  const layoutNovo = temLayoutNovo(post.slug, locale);
+  const topicos = layoutNovo ? topicosDoCorpo(post.body ?? '') : [];
+  // A mesma seção de sempre, agora guardada numa variável pra poder entrar
+  // ANTES da newsletter no layout novo. Atrás dela, quem terminava o artigo
+  // passava por compartilhar, tags, autor, comentários e newsletter antes de
+  // ver a primeira chamada de verdade.
+  const ctaFinalSecao = (
+    <section className="bg-gt-bg py-12 md:py-16 border-t border-gt-border">
+      <div className="container-narrow text-center">
+        <h2 className="text-2xl md:text-3xl text-gt-text mb-4">
+          Pronto pra rodar essa rota?
+        </h2>
+        <p className="text-gt-text-muted mb-6 font-sans">
+          Baixa o GT e começa a planejar agora.
+        </p>
+        <div className="flex flex-wrap gap-3 justify-center">
+          <Button href="/baixar">{tc('baixarGratis')}</Button>
+          <Button href="/planos" variant="outline">
+            {tc('explorarPlanos')}
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
   const piloto = locale === 'pt' ? PILOTOS[post.slug] : undefined;
   const cartaoRotaTopo = piloto?.cartaoRotaTopo ?? 'manter';
   const rotaDoPiloto = piloto?.variante === 'rota' ? rotasProntas[0] : undefined;
@@ -438,6 +479,15 @@ export default async function PostPage({ params }: PageProps) {
           <div className="container-narrow">
             {rotasProntas.length > 0 && cartaoRotaTopo === 'manter' && cartaoRotas}
 
+            {layoutNovo && (
+              <IndiceTopicos
+                topicos={topicos}
+                artigo={post.slug}
+                rotaHref={rotasProntas[0] ? `/rotas/${rotasProntas[0].rota.slug}` : undefined}
+                rotaTexto={rotasProntas[0] ? 'Ver a rota completa' : undefined}
+              />
+            )}
+
             {post.audioUrl && (
               <div className="mb-10 bg-gt-card border border-gt-border rounded-lg p-5">
                 <p className="flex items-center gap-2 text-sm font-medium text-gt-green font-sans mb-3">
@@ -506,6 +556,13 @@ export default async function PostPage({ params }: PageProps) {
               <div className="mt-10">{cartaoRotas}</div>
             )}
 
+            {layoutNovo && (
+              <BlocoApp
+                titulo="Leva essa viagem no bolso"
+                frase="O GT Overlander monta o trajeto a partir do que você escreve, com as paradas, os postos do caminho e o mapa offline pra quando o sinal acabar."
+              />
+            )}
+
             <ShareButtons
               url={shareUrl}
               title={post.title}
@@ -568,25 +625,17 @@ export default async function PostPage({ params }: PageProps) {
         </div>
       </article>
 
-      <NewsletterBlog />
-
-      {/* CTA contextual */}
-      <section className="bg-gt-bg py-12 md:py-16 border-t border-gt-border">
-        <div className="container-narrow text-center">
-          <h2 className="text-2xl md:text-3xl text-gt-text mb-4">
-            Pronto pra rodar essa rota?
-          </h2>
-          <p className="text-gt-text-muted mb-6 font-sans">
-            Baixa o GT e começa a planejar agora.
-          </p>
-          <div className="flex flex-wrap gap-3 justify-center">
-            <Button href="/baixar">{tc('baixarGratis')}</Button>
-            <Button href="/planos" variant="outline">
-              {tc('explorarPlanos')}
-            </Button>
-          </div>
-        </div>
-      </section>
+      {layoutNovo ? (
+        <>
+          {ctaFinalSecao}
+          <NewsletterBlog />
+        </>
+      ) : (
+        <>
+          <NewsletterBlog />
+          {ctaFinalSecao}
+        </>
+      )}
 
 
       {related.length > 0 && (
