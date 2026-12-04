@@ -98,12 +98,12 @@ export const rotaSchema = defineType({
     }),
     defineField({
       name: 'maisArtigos',
-      title: 'Mais artigos do blog (fim da página)',
+      title: 'Artigos ligados a esta rota',
       type: 'array',
       of: [{ type: 'reference', to: [{ type: 'post' }] }],
       description:
-        'Até 6 artigos sobre o mesmo destino ou assunto (pedágio, documentos, cidades do caminho). Aparecem em cartões no fim da página.',
-      validation: (Rule) => Rule.max(6).unique(),
+        'Artigos sobre o mesmo destino ou assunto (pedágio, documentos, cidades do caminho). Fazem duas coisas: os 6 PRIMEIROS viram cartões no fim desta página, e TODOS eles acendem o cartão "Essa viagem tem rota pronta" lá no artigo. Por isso pode passar de 6 — o excedente serve ao caminho blog → rota, sem poluir esta página. Ponha os mais fortes no começo.',
+      validation: (Rule) => Rule.max(12).unique(),
     }),
     defineField({
       name: 'ordem',

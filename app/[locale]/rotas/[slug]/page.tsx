@@ -157,7 +157,14 @@ export default async function RotaPage({ params }: { params: { locale: string; s
   ];
 
   // Sem repetir o artigo principal e sem referência quebrada (artigo apagado).
-  const maisArtigos = (rota.maisArtigos ?? []).filter((a) => a?.slug && a.slug !== rota.artigo?.slug);
+  // O campo aceita mais de 6 porque ele tem dois usos: desenhar os cartões
+  // daqui E acender o cartão de rota lá no artigo (lib/rotas.ts,
+  // getRotasDoArtigo). Aqui ficam só os 6 primeiros, pra o fim da página não
+  // virar parede de cartão; o excedente continua valendo no outro sentido.
+  const MAX_CARTOES = 6;
+  const maisArtigos = (rota.maisArtigos ?? [])
+    .filter((a) => a?.slug && a.slug !== rota.artigo?.slug)
+    .slice(0, MAX_CARTOES);
   const mostraSalvos = ficha.salvamentos >= MIN_SALVAMENTOS;
   const mostraNota = ficha.nota !== null && ficha.avaliacoes >= MIN_AVALIACOES;
   const capaArtigo = rota.artigo ? urlForImage(rota.artigo.coverImage as never)?.width(640).height(360).url() : null;
