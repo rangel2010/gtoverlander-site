@@ -282,6 +282,20 @@ function Passos() {
   );
 }
 
+/**
+ * Linhas pequenas do fim. A das 48 horas (06/12/2026): a página conta até 31/12,
+ * mas dentro do app cada pessoa tem 48 horas a partir do momento em que vê a
+ * oferta. Sem ela, quem volta dias depois acha que foi enganado.
+ */
+function LinhasFinais() {
+  return (
+    <div className="space-y-2 font-sans text-sm text-[#f3efe6]/60 text-center lg:text-left">
+      <p>Depois que a oferta abrir no app, você tem 48 horas para aproveitar.</p>
+      <p>Oferta válida para a primeira assinatura. A cobrança é feita pela loja do seu celular.</p>
+    </div>
+  );
+}
+
 function Encerrada() {
   return (
     <div className="max-w-xl mx-auto px-6 py-16 min-h-[100dvh] flex flex-col justify-center">
@@ -318,7 +332,9 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
       {encerrada ? (
         <Encerrada />
       ) : (
-        <div className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-14">
+        <div className="max-w-7xl mx-auto px-5 md:px-10 pt-8 md:pt-14 pb-44 lg:pb-14">
+          {/* Folga no fim (pb-44) pro aviso de cookies, que no celular ocupa a
+              largura toda embaixo, não cobrir as últimas linhas. */}
           <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_1fr] gap-8 lg:gap-14">
             {/* Coluna da oferta */}
             <div className="space-y-6 min-w-0">
@@ -335,6 +351,12 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
               </p>
               <Contagem agora={agora} />
               <Precos />
+              {/* No computador as linhas finais ficam aqui, na coluna da esquerda:
+                  o aviso de cookies abre no canto de baixo à direita e cobria
+                  essas linhas quando ficavam embaixo do "Como pegar" (06/12). */}
+              <div className="hidden lg:block">
+                <LinhasFinais />
+              </div>
             </div>
 
             {/* Coluna de ação */}
@@ -347,9 +369,9 @@ export function OfertaPagina({ encerradaNoServidor }: { encerradaNoServidor: boo
                 aparelho !== 'computador' && <BotoesLoja aparelho={aparelho} />
               )}
               <Passos />
-              <p className="font-sans text-sm text-[#f3efe6]/60 text-center lg:text-left">
-                Oferta válida para a primeira assinatura. A cobrança é feita pela loja do seu celular.
-              </p>
+              <div className="lg:hidden">
+                <LinhasFinais />
+              </div>
             </div>
           </div>
         </div>
