@@ -312,10 +312,11 @@
       "i10": "CarPlay and Android Auto"
     },
     "contribuicao": {
-      "titulo": "Earn more trips by contributing",
-      "desc": "Helping the database earns you trips, on any plan. Each path counts on its own.",
-      "c1": "{n} of your points approved by the community earn 1 trip",
-      "c2": "{n} validations made on site earn 1 trip"
+      "titulo": "Contribute to the map and compete in the season",
+      "desc": "Every quarter, the top contributors get 1 year of Pro. Open to everyone, including people who already subscribe.",
+      "c1": "Validate a place on site",
+      "c2": "Have a place you added confirmed by someone else",
+      "c3": "Bring a friend who uses the app"
     },
     "business": {
       "label": "For businesses on the route",
@@ -336,7 +337,7 @@
     },
     "faq": {
       "q1": "Can I try before subscribing?",
-      "a1": "The Free plan isn't a trial — it's free forever. You get 3 trips on us, built with the AI copilot or adopted from the community, plus your country's map offline and unlimited radar. And you can earn more trips by contributing to the database, without paying anything.",
+      "a1": "The Free plan isn't a trial — it's free forever. You get 3 trips on us, built with the AI copilot or adopted from the community, plus your country's map offline and unlimited radar. And whoever contributes to the database competes in the contribution season: every quarter, the top contributors get 1 year of Pro.",
       "q2": "Can I cancel anytime?",
       "a2": "Yes. Cancel whenever you want, no penalty. The plan stays active until the end of the already-paid cycle and then automatically reverts to Free.",
       "q3": "What's the difference between monthly and annual?",
@@ -441,7 +442,7 @@
     "cat2a4": "The database started with public OpenStreetMap data, processed and classified by the GT team into stop categories built for overlanders. Today the database is alive: overlanders validate and add points directly in the app, on any plan.",
     "cat3titulo": "Plans and payment",
     "cat3q1": "Can I try before subscribing?",
-    "cat3a1": "Free isn't a trial. You use GT free forever, with the same AI engine as the paid plans, all waypoints, unlimited radar, CarPlay and Android Auto. That's 3 trips on us — they don't renew, but you can earn more by contributing to the database.",
+    "cat3a1": "Free isn't a trial. You use GT free forever, with the same AI engine as the paid plans, all waypoints, unlimited radar, CarPlay and Android Auto. That's 3 trips on us, and they don't renew. Whoever contributes to the database competes in the contribution season: every quarter, the top contributors get 1 year of Pro.",
     "cat3q2": "Can I cancel whenever I want?",
     "cat3a2": "Yes, with no penalty. Your plan stays active until the end of the cycle you already paid for, then returns to Free automatically. Your routes are never deleted: any beyond the Free limit stay locked and come back intact when you subscribe again.",
     "cat3q3": "What's the difference between Plus and Pro?",

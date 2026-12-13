@@ -39,11 +39,6 @@ export interface Plano {
   viagensSaoGastas: boolean;
 }
 
-export interface Contribuicao {
-  PONTOS_APROVADOS_POR_VIAGEM: number;
-  VALIDACOES_NO_LOCAL_POR_VIAGEM: number;
-}
-
 export interface Selo {
   VOTOS_PARA_VERIFICADO: number;
   CONFIRMACOES_NO_LOCAL: number;
@@ -54,7 +49,9 @@ export interface Selo {
 
 export interface Regua {
   planos: Plano[];
-  contribuicao: Contribuicao;
+  // `contribuicao` (viagem ganha por contribuir) saiu em 13/12/2026: a regra
+  // acabou e virou a temporada de contribuição, que a página descreve sem números.
+  // O servidor ainda manda o campo por um tempo; aqui ele é ignorado.
   selo: Selo;
   /** true quando veio da API; false quando caímos no piso. */
   aoVivo: boolean;
@@ -101,10 +98,6 @@ const PISO: Omit<Regua, 'aoVivo'> = {
       viagensSaoGastas: false,
     },
   ],
-  contribuicao: {
-    PONTOS_APROVADOS_POR_VIAGEM: 5,
-    VALIDACOES_NO_LOCAL_POR_VIAGEM: 5,
-  },
   selo: {
     VOTOS_PARA_VERIFICADO: 1,
     CONFIRMACOES_NO_LOCAL: 1,
@@ -138,7 +131,6 @@ export async function getRegua(): Promise<Regua> {
 
     return {
       planos,
-      contribuicao: d.contribuicao ?? PISO.contribuicao,
       selo: d.selo ?? PISO.selo,
       aoVivo: true,
     };

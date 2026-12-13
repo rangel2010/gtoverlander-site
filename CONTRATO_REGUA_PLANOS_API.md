@@ -73,10 +73,7 @@ Público, sem autenticação, sem chave. **Já está no ar.**
       "viagensSaoGastas": false
     }
   ],
-  "contribuicao": {
-    "PONTOS_APROVADOS_POR_VIAGEM": 5,
-    "VALIDACOES_NO_LOCAL_POR_VIAGEM": 5
-  },
+  "contribuicao": { "...": "campo antigo, ignorado pela landing desde 13/12/2026; sai do servidor depois" },
   "selo": {
     "VOTOS_PARA_VERIFICADO": 1,
     "CONFIRMACOES_NO_LOCAL": 1,
@@ -111,11 +108,20 @@ Não é "3 por mês" nem "3 guardadas". O contador é vitalício e **apagar não
 
 Sugestão de texto: **"3 viagens por nossa conta"** — e, no detalhe, *"feitas pela IA ou adotadas da comunidade; não renovam"*.
 
-### 2. Dá pra **ganhar** mais viagem, e isso é argumento de venda
+### 2. Não existe mais viagem ganha: existe a **temporada de contribuição** (decisão de 13/12/2026)
 
-`contribuicao` diz o preço: **5 pontos seus aprovados pela comunidade = 1 viagem**, e **5 validações feitas no local = 1 viagem** (separadas, não somadas).
+A regra "5 pontos aprovados = 1 viagem" e "5 validações no local = 1 viagem" **acabou**. O Free tem 3 viagens, para sempre, sem aumentar. O campo `contribuicao` ainda vem no endpoint só para não quebrar páginas antigas; a landing **não lê** mais esse campo, e ele sai do servidor depois.
 
-Vale aparecer na página. É o que faz o Free parecer generoso em vez de mesquinho — quem quer mais **paga ou trabalha**.
+A cada trimestre do calendário, os melhores colaboradores ganham **1 ano de Pro**. A primeira temporada começa em **1º de janeiro de 2027**.
+
+- Três jeitos de pontuar, e só conta o que for feito dentro da temporada: **validar um lugar no local**, **ter um lugar seu confirmado por outra pessoa** e **trazer um amigo que use o app**.
+- Os primeiros colocados ganham 1 ano de Pro; os 3 primeiros ganham medalha.
+- Quem já assina também disputa.
+- A classificação mostra posição e nome de todos; a pontuação, cada um vê só a sua.
+
+**Na landing, nenhum número:** quantos ganham, quantos pontos vale cada ação e a pontuação mínima são editados no painel e mudam sem aviso. Escrever "os melhores colaboradores", nunca "os 10 primeiros". Não chamar de concurso nem de sorteio. Não falar em viagem ganha.
+
+Rota feita com plano pago fica guardada **com cadeado** quando o plano acaba: nada é apagado, e ela volta a abrir quando a pessoa retoma o plano. As viagens do Free continuam abertas.
 
 ### 3. O preço que sai daqui é o **de tabela**, não o promocional
 
@@ -194,12 +200,12 @@ export function reais(centavos: number, locale = 'pt-BR'): string {
 - [ ] **Varrer a landing atrás de limite escrito à mão** — "5 rotas", "2 países", "100 chamadas de IA", "ilimitado" e parentes. Todos passam a vir de `getPlanos()`. É este passo que faz o trabalho valer.
 - [ ] `null` desenhado como **"Ilimitado"**, nunca como zero ou vazio.
 - [ ] O texto do Free diz **"3 viagens por nossa conta"** e explica que não renovam.
-- [ ] A contribuição aparece como caminho alternativo ("ganhe mais viagens contribuindo").
+- [x] A contribuição aparece como **temporada de contribuição** (1 ano de Pro por trimestre para os melhores colaboradores), sem número nenhum. Feito em 13/12/2026.
 - [ ] Placeholders nas mensagens do next-intl, em todos os idiomas — número nunca escrito dentro da tradução.
 - [ ] Conferir a página com a API fora do ar: tem que mostrar o piso, não erro e não tabela vazia.
 
 ## O que a aba do app ainda deve
 
 - O **desconto do site** não existe como dado em lugar nenhum. Enquanto não existir, o endpoint só dá o preço de tabela.
-- A régua cobra hoje **criar rota** e **editar rota congelada**. Anúncios simultâneos, aparelhos e a moeda de contribuição estão escritos mas ainda não aplicados — a landing pode anunciá-los, sabendo que a cobrança chega em seguida.
+- A régua cobra hoje **criar rota** e **editar rota congelada**. Anúncios simultâneos e aparelhos estão escritos mas ainda não aplicados — a landing pode anunciá-los, sabendo que a cobrança chega em seguida.
 - O endereço `beta.gtoverlander.com.br` **vira `app.gtoverlander.com.br`** na virada de domínio. Mesma regra do contrato dos números: **use variável de ambiente, não crave `beta.` no código.**

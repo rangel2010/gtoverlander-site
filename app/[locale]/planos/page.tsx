@@ -235,8 +235,10 @@ export default async function PlanosPage({
             </div>
           </ScrollReveal>
 
-          {/* Contribuição: o caminho de ganhar viagem sem pagar. É argumento de
-              venda do Free, não letra miúda. */}
+          {/* Temporada de contribuição (13/12/2026): a cada trimestre, os melhores
+              colaboradores ganham 1 ano de Pro. Substitui a regra antiga de viagem por
+              contribuição, que acabou. Sem número nenhum aqui: quantos ganham e
+              quantos pontos valem são editados no painel e mudam sem aviso. */}
           <ScrollReveal>
             <div className="mt-12 bg-gt-bg border border-gt-border rounded-lg p-7 md:p-8">
               <h3 className="text-2xl text-gt-text mb-2">
@@ -246,10 +248,7 @@ export default async function PlanosPage({
                 {t('contribuicao.desc')}
               </p>
               <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3">
-                {[
-                  t('contribuicao.c1', { n: regua.contribuicao.PONTOS_APROVADOS_POR_VIAGEM }),
-                  t('contribuicao.c2', { n: regua.contribuicao.VALIDACOES_NO_LOCAL_POR_VIAGEM }),
-                ].map((linha) => (
+                {[t('contribuicao.c1'), t('contribuicao.c2'), t('contribuicao.c3')].map((linha) => (
                   <li key={linha} className="flex gap-3 text-sm text-gt-text font-sans">
                     <span aria-hidden className="text-gt-orange-text shrink-0">+</span>
                     <span>{linha}</span>

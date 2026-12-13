@@ -25,7 +25,7 @@ nesta pasta). **Nunca escreva um número destes à mão numa página.**
   funciona sem internet, na estrada toda.
 - **Radar completo e ilimitado** — encontrar o que está perto de você agora,
   quantas vezes quiser, sempre.
-- **Validar e cadastrar pontos, sem limite** — e ganhar viagens por isso.
+- **Validar e cadastrar pontos, sem limite** — e disputar a temporada de contribuição.
 - **Publicar suas rotas** para a comunidade.
 - **1 aparelho** conectado.
 
@@ -75,19 +75,29 @@ Tudo do Plus, mais:
 
 ---
 
-## Ganhe viagens contribuindo — vale para qualquer plano
+## Temporada de contribuição — vale para qualquer plano (decisão de 13/12/2026)
 
-Quem ajuda a base ganha viagem. Dois caminhos, **cada um vale por si** (não se
-somam):
+**Ninguém ganha mais viagem por contribuir.** A regra antiga (5 pontos aprovados
+ou 5 validações no local = 1 viagem) acabou. O Free tem **3 viagens, para
+sempre, sem aumentar**.
 
-- **5 pontos seus aprovados pela comunidade = 1 viagem**
-- **5 validações feitas no local (com GPS) = 1 viagem**
+A cada trimestre do calendário, os melhores colaboradores ganham **1 ano de Pro**. A primeira temporada começa em **1º de janeiro de 2027**.
 
-Validar um lugar que você conhece sem estar lá **continua valendo** para a
-comunidade e para o XP — só não conta como moeda.
+- Três jeitos de pontuar, e só conta o que for feito dentro da temporada: **validar um lugar no local**, **ter um lugar seu confirmado por outra pessoa** e **trazer um amigo que use o app**.
+- Os primeiros colocados ganham 1 ano de Pro; os 3 primeiros ganham medalha.
+- Quem já assina também disputa.
+- A classificação mostra posição e nome de todos; a pontuação, cada um vê só a sua.
 
-> Isto é argumento de venda, não letra miúda. É o que faz o Free parecer
-> generoso em vez de mesquinho: quem quer mais **paga ou trabalha**.
+**Na landing, nenhum número:** quantos ganham, quantos pontos vale cada ação e a pontuação mínima são editados no painel e mudam sem aviso. Escrever "os melhores colaboradores", nunca "os 10 primeiros". Não chamar de concurso nem de sorteio. Não falar em viagem ganha.
+
+Validar um lugar sem estar lá **continua valendo** para a comunidade e para o
+XP — só não pontua na temporada.
+
+**Rota feita com plano pago** fica guardada **com cadeado** quando o plano acaba:
+nada é apagado, e ela volta a abrir quando a pessoa retoma o plano. As viagens
+do Free continuam abertas.
+
+> Plano Lite: não está na vitrine; não citar na landing.
 
 ---
 

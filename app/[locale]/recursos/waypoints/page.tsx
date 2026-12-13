@@ -52,7 +52,7 @@ const faq = [
   },
   {
     q: 'Quem pode validar e cadastrar pontos?',
-    a: 'Qualquer overlander, em qualquer plano, sem limite de quantidade. Validar e cadastrar é livre pra todos — e rende viagem: 5 pontos seus aprovados pela comunidade valem 1 viagem, e 5 validações feitas no local valem outra. Cada validação também rende XP no GT Explorer.',
+    a: 'Qualquer overlander, em qualquer plano, sem limite de quantidade. Validar e cadastrar é livre pra todos. E conta na temporada de contribuição: validar um lugar no local e ter um lugar seu confirmado por outra pessoa somam pontos, e a cada trimestre os melhores colaboradores ganham 1 ano de Pro. Cada validação também rende XP no GT Explorer.',
   },
   {
     q: 'Funciona offline?',
@@ -68,7 +68,7 @@ const faq = [
   },
   {
     q: 'O que ganho validando ou cadastrando?',
-    a: 'XP no GT Explorer (sobe nível, cria reputação no ranking regional), satisfação de ver a base ficando melhor, e um benefício prático: as próximas viagens da comunidade ficam mais ricas — incluindo as suas. Quanto mais gente contribui, mais valor a base entrega pra todo mundo.',
+    a: 'Pontos na temporada de contribuição, quando você valida no local ou quando um lugar seu é confirmado por outra pessoa (a cada trimestre, os melhores colaboradores ganham 1 ano de Pro), XP no GT Explorer (sobe nível, cria reputação no ranking regional), satisfação de ver a base ficando melhor, e um benefício prático: as próximas viagens da comunidade ficam mais ricas — incluindo as suas. Quanto mais gente contribui, mais valor a base entrega pra todo mundo.',
   },
 ];
 
@@ -140,7 +140,7 @@ export default async function WaypointsPage() {
       <FeatureScreenshot
         kicker="A base é viva"
         title="Quem passou por lá é a única fonte disso"
-        desc="Continua de pé, mudou alguma coisa ou fechou — um voto por pessoa, direto na tela. Dá pra completar com detalhes que só quem esteve lá sabe, tipo se o lugar tem ponto de recarga. Validar e cadastrar é livre em qualquer plano, sem limite, e ainda rende viagem."
+        desc="Continua de pé, mudou alguma coisa ou fechou — um voto por pessoa, direto na tela. Dá pra completar com detalhes que só quem esteve lá sabe, tipo se o lugar tem ponto de recarga. Validar e cadastrar é livre em qualquer plano, sem limite, e conta na temporada de contribuição."
         bg="card"
       />
 

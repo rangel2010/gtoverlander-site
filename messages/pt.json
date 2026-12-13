@@ -312,10 +312,11 @@
       "i10": "CarPlay e Android Auto"
     },
     "contribuicao": {
-      "titulo": "Ganhe mais viagens contribuindo",
-      "desc": "Quem ajuda a base ganha viagem, em qualquer plano. Os dois caminhos valem por si.",
-      "c1": "{n} pontos seus aprovados pela comunidade valem 1 viagem",
-      "c2": "{n} validações feitas no local valem 1 viagem"
+      "titulo": "Contribua com o mapa e dispute a temporada",
+      "desc": "A cada trimestre, os melhores colaboradores ganham 1 ano de Pro. Vale para todo mundo, inclusive para quem já assina.",
+      "c1": "Validar um lugar no local",
+      "c2": "Ter um lugar seu confirmado por outra pessoa",
+      "c3": "Trazer um amigo que use o app"
     },
     "business": {
       "label": "Pra quem tem negócio na rota",
@@ -336,7 +337,7 @@
     },
     "faq": {
       "q1": "Posso testar antes de assinar?",
-      "a1": "O plano Free não é trial — é grátis pra sempre. São 3 viagens por nossa conta, feitas com o copiloto de IA ou adotadas da comunidade, mais o mapa do seu país offline e radar ilimitado. E dá pra ganhar mais viagens contribuindo com a base, sem pagar nada.",
+      "a1": "O plano Free não é trial — é grátis pra sempre. São 3 viagens por nossa conta, feitas com o copiloto de IA ou adotadas da comunidade, mais o mapa do seu país offline e radar ilimitado. E quem contribui com a base disputa a temporada de contribuição: a cada trimestre, os melhores colaboradores ganham 1 ano de Pro.",
       "q2": "Posso cancelar a qualquer momento?",
       "a2": "Sim. Cancele quando quiser, sem multa. O plano segue ativo até o fim do ciclo já pago e depois volta automaticamente pro Free.",
       "q3": "Qual a diferença entre mensal e anual?",
@@ -441,7 +442,7 @@
     "cat2a4": "A base começou com dados públicos do OpenStreetMap, processados e classificados pelo time GT em categorias de parada pensadas pro overlander. Hoje a base é viva: overlanders validam e cadastram pontos direto pelo app, em qualquer plano.",
     "cat3titulo": "Planos e pagamento",
     "cat3q1": "Posso testar antes de assinar?",
-    "cat3a1": "Free não é trial. Você usa o GT grátis pra sempre, com o mesmo motor de IA dos planos pagos, todos os waypoints, radar ilimitado, CarPlay e Android Auto. São 3 viagens por nossa conta — elas não renovam, mas dá pra ganhar mais contribuindo com a base.",
+    "cat3a1": "Free não é trial. Você usa o GT grátis pra sempre, com o mesmo motor de IA dos planos pagos, todos os waypoints, radar ilimitado, CarPlay e Android Auto. São 3 viagens por nossa conta, que não renovam. E quem contribui com a base disputa a temporada de contribuição: a cada trimestre, os melhores colaboradores ganham 1 ano de Pro.",
     "cat3q2": "Posso cancelar quando quiser?",
     "cat3a2": "Sim, sem multa. O plano segue ativo até o fim do ciclo já pago e depois volta pro Free automaticamente. Suas rotas nunca são apagadas: as que passarem do limite do Free ficam com um cadeado e voltam intactas quando você assinar de novo.",
     "cat3q3": "Qual a diferença entre Plus e Pro?",
