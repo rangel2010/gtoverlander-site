@@ -312,11 +312,20 @@
       "i10": "CarPlay y Android Auto"
     },
     "contribuicao": {
-      "titulo": "Contribuye con el mapa y compite en la temporada",
-      "desc": "Cada trimestre, los mejores colaboradores ganan 1 año de Pro. Vale para todos, incluso para quienes ya están suscritos.",
-      "c1": "Validar un lugar en el sitio",
-      "c2": "Que otra persona confirme un lugar tuyo",
-      "c3": "Traer a un amigo que use la app"
+      "kicker": "Temporada de contribución · la primera empieza el 1 de enero",
+      "titulo": "¿Quieres ganar 1 año de suscripción Pro de GT Overlander?",
+      "lead1": "En la ruta, nadie viaja solo. Cada lugar que confirmas se vuelve tranquilidad para quien viene detrás. Cada consejo tuyo le ahorra a alguien un desvío, una mala noche, un tanque en reserva. Y cada punto confirmado hace más inteligente a la IA de GT Overlander a la hora de armar el próximo itinerario, incluido el tuyo.",
+      "lead2": "Así la comunidad se hace más fuerte. Y quienes más contribuyen reciben premio.",
+      "premio": "Cada 3 meses, los campeones de la temporada ganan 1 año de suscripción Pro de GT Overlander.",
+      "medalha": "Y los 3 primeros también se llevan la medalla de campeón de la temporada.",
+      "a1t": "¿Pasaste por un lugar? Valídalo",
+      "a1d": "Confirma que sigue ahí, cuenta cómo está y deja tu consejo para el próximo viajero. La validación hecha en el propio lugar es la que suma puntos.",
+      "a2t": "¿Encontraste un lugar nuevo? Regístralo",
+      "a2d": "Pon en el mapa esa gasolinera, ese camping o ese mirador que nadie conocía. Cuando otro viajero lo confirme, tú también sumas puntos.",
+      "a3t": "Trae a tus amigos",
+      "a3d": "Cuantos más amigos que usen la app traigas, más puntos sumas. Y más gente cuidando el mapa contigo.",
+      "todos": "Vale para todos, incluso para quienes ya están suscritos. La comunidad crece con cada contribución tuya.",
+      "cta": "Descargar la app y empezar"
     },
     "business": {
       "label": "Para quien tiene negocio en la ruta",

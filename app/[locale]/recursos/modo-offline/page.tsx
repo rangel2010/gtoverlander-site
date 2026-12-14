@@ -81,7 +81,7 @@ const faq = (extraPlus: number, extraPro: number) => [
   },
   {
     q: 'Posso validar e cadastrar pontos offline?',
-    a: 'Sim, em qualquer plano e sem limite. E o que mais importa: a validação guarda a coordenada do momento em que você validou, não a de quando o celular conseguiu enviar. Quem confirmou o lugar estando lá continua recebendo o selo de verificado no local, mesmo que só reconecte no dia seguinte. Validar ainda te rende viagens.',
+    a: 'Sim, em qualquer plano e sem limite. E o que mais importa: a validação guarda a coordenada do momento em que você validou, não a de quando o celular conseguiu enviar. Quem confirmou o lugar estando lá continua recebendo o selo de verificado no local, mesmo que só reconecte no dia seguinte. E a validação feita no local conta na temporada de contribuição.',
   },
   {
     q: 'Quem é Free recebe uma base pior?',

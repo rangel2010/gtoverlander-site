@@ -5,6 +5,7 @@ import { FeatureFaq } from '@/components/sections/feature-faq';
 import { PlansCards } from '@/components/sections/plans-cards';
 import { productPlansLd, jsonLdScriptProps, getPageAlternates } from '@/lib/seo';
 import { ScrollReveal } from '@/components/scroll-reveal';
+import { TemporadaContribuicao } from '@/components/sections/temporada-contribuicao';
 import { DESAPEGA_ABERTO_A_TODOS, BUSINESS_SIGNUP_URL } from '@/lib/product-config';
 import { getRegua, plano, reais } from '@/lib/planos';
 
@@ -235,26 +236,35 @@ export default async function PlanosPage({
             </div>
           </ScrollReveal>
 
-          {/* Temporada de contribuição (13/12/2026): a cada trimestre, os melhores
-              colaboradores ganham 1 ano de Pro. Substitui a regra antiga de viagem por
-              contribuição, que acabou. Sem número nenhum aqui: quantos ganham e
-              quantos pontos valem são editados no painel e mudam sem aviso. */}
+          {/* Temporada de contribuição (13/12/2026): a cada 3 meses, os melhores
+              colaboradores ganham 1 ano de assinatura Pro. Substitui a regra
+              antiga de viagem por contribuição, que acabou. Sem número nenhum:
+              quantos ganham e quantos pontos valem mudam no painel sem aviso. */}
           <ScrollReveal>
-            <div className="mt-12 bg-gt-bg border border-gt-border rounded-lg p-7 md:p-8">
-              <h3 className="text-2xl text-gt-text mb-2">
-                {t('contribuicao.titulo')}
-              </h3>
-              <p className="text-sm text-gt-text-muted font-sans mb-5 max-w-2xl">
-                {t('contribuicao.desc')}
-              </p>
-              <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3">
-                {[t('contribuicao.c1'), t('contribuicao.c2'), t('contribuicao.c3')].map((linha) => (
-                  <li key={linha} className="flex gap-3 text-sm text-gt-text font-sans">
-                    <span aria-hidden className="text-gt-orange-text shrink-0">+</span>
-                    <span>{linha}</span>
-                  </li>
-                ))}
-              </ul>
+            <div className="mt-12">
+              <TemporadaContribuicao
+                textos={{
+                  kicker: t('contribuicao.kicker'),
+                  titulo: t('contribuicao.titulo'),
+                  lead1: t('contribuicao.lead1'),
+                  lead2: t('contribuicao.lead2'),
+                  premio: t('contribuicao.premio'),
+                  medalha: t('contribuicao.medalha'),
+                  a1t: t('contribuicao.a1t'),
+                  a1d: t('contribuicao.a1d'),
+                  a2t: t('contribuicao.a2t'),
+                  a2d: t('contribuicao.a2d'),
+                  a3t: t('contribuicao.a3t'),
+                  a3d: t('contribuicao.a3d'),
+                  todos: t('contribuicao.todos'),
+                  cta: t('contribuicao.cta'),
+                }}
+                botao={
+                  <Button href="/baixar" size="lg">
+                    {t('contribuicao.cta')}
+                  </Button>
+                }
+              />
             </div>
           </ScrollReveal>
         </div>

@@ -312,11 +312,20 @@
       "i10": "CarPlay e Android Auto"
     },
     "contribuicao": {
-      "titulo": "Contribua com o mapa e dispute a temporada",
-      "desc": "A cada trimestre, os melhores colaboradores ganham 1 ano de Pro. Vale para todo mundo, inclusive para quem já assina.",
-      "c1": "Validar um lugar no local",
-      "c2": "Ter um lugar seu confirmado por outra pessoa",
-      "c3": "Trazer um amigo que use o app"
+      "kicker": "Temporada de contribuição · a primeira começa em 1º de janeiro",
+      "titulo": "Quer ganhar 1 ano de assinatura Pro do GT Overlander?",
+      "lead1": "Na estrada, ninguém viaja sozinho. Cada lugar que você confirma vira segurança pra quem vem atrás. Cada dica sua poupa um desvio, uma noite ruim, um tanque na reserva. E cada ponto confirmado deixa a IA do GT Overlander mais esperta na hora de montar o próximo roteiro, inclusive o seu.",
+      "lead2": "É assim que a comunidade fica mais forte. E quem mais contribui é premiado.",
+      "premio": "A cada 3 meses, os campeões da temporada ganham 1 ano de assinatura Pro do GT Overlander.",
+      "medalha": "E os 3 primeiros ainda levam a medalha de campeão da temporada.",
+      "a1t": "Passou por um lugar? Valide",
+      "a1d": "Confirme se ele continua lá, conte como está e deixe a sua dica pro próximo viajante. A validação feita no próprio local é a que soma pontos.",
+      "a2t": "Achou um lugar novo? Cadastre",
+      "a2d": "Coloque no mapa aquele posto, camping ou mirante que ninguém conhecia. Quando outro viajante confirmar, você ganha pontos também.",
+      "a3t": "Traga seus amigos",
+      "a3d": "Quanto mais amigos usando o app você trouxer, mais pontos você ganha. E mais gente cuidando do mapa junto com você.",
+      "todos": "Vale pra todo mundo, inclusive pra quem já assina. A comunidade cresce junto com as suas contribuições.",
+      "cta": "Baixar o app e começar"
     },
     "business": {
       "label": "Pra quem tem negócio na rota",
