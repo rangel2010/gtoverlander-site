@@ -312,7 +312,6 @@
       "i10": "CarPlay y Android Auto"
     },
     "contribuicao": {
-      "kicker": "Temporada de contribución · la primera empieza el 1 de enero",
       "titulo": "¿Quieres ganar 1 año de suscripción Pro de GT Overlander?",
       "lead1": "En la ruta, nadie viaja solo. Cada lugar que confirmas se vuelve tranquilidad para quien viene detrás. Cada consejo tuyo le ahorra a alguien un desvío, una mala noche, un tanque en reserva. Y cada punto confirmado hace más inteligente a la IA de GT Overlander a la hora de armar el próximo itinerario, incluido el tuyo.",
       "lead2": "Así la comunidad se hace más fuerte. Y quienes más contribuyen reciben premio.",
@@ -325,7 +324,12 @@
       "a3t": "Trae a tus amigos",
       "a3d": "Cuantos más amigos que usen la app traigas, más puntos sumas. Y más gente cuidando el mapa contigo.",
       "todos": "Vale para todos, incluso para quienes ya están suscritos. La comunidad crece con cada contribución tuya.",
-      "cta": "Descargar la app y empezar"
+      "cta": "Descargar la app y empezar",
+      "kickerEstreia": "Temporada de estreno · ya empezó · va hasta el {data}",
+      "kickerAberta": "Temporada de contribución · ya empezó · va hasta el {data}",
+      "kickerAntes": "Temporada de contribución · la primera empieza el {data}",
+      "kickerSemData": "Temporada de contribución",
+      "estreiaValendo": "La temporada de estreno ya está en marcha: todo lo que aportaste desde el 1 de diciembre ya cuenta."
     },
     "business": {
       "label": "Para quien tiene negocio en la ruta",

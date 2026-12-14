@@ -8,6 +8,7 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 import { TemporadaContribuicao } from '@/components/sections/temporada-contribuicao';
 import { DESAPEGA_ABERTO_A_TODOS, BUSINESS_SIGNUP_URL } from '@/lib/product-config';
 import { getRegua, plano, reais } from '@/lib/planos';
+import { getTemporada, diaEMes } from '@/lib/temporada';
 
 export async function generateMetadata({
   params: { locale },
@@ -65,6 +66,19 @@ export default async function PlanosPage({
   // Toda a régua vem da API — ver lib/planos.ts e PLANOS_O_QUE_CADA_UM_ENTREGA.md.
   // Nenhum limite escrito à mão aqui.
   const regua = await getRegua();
+  // Temporada de contribuição: estado e datas vêm do servidor (14/12/2026).
+  const temporada = await getTemporada();
+  const kickerTemporada = !temporada
+    ? t('contribuicao.kickerSemData')
+    : temporada.estado === 'antes'
+      ? t('contribuicao.kickerAntes', { data: diaEMes(temporada.inicio, locale) })
+      : t(temporada.estreia ? 'contribuicao.kickerEstreia' : 'contribuicao.kickerAberta', {
+          data: diaEMes(temporada.ultimoDia, locale),
+        });
+  const leadTemporada =
+    temporada?.estado === 'aberta' && temporada.estreia
+      ? `${t('contribuicao.lead1')} ${t('contribuicao.estreiaValendo')}`
+      : t('contribuicao.lead1');
   const free = plano(regua, 'free');
   const plus = plano(regua, 'plus');
   const pro = plano(regua, 'pro');
@@ -244,9 +258,9 @@ export default async function PlanosPage({
             <div className="mt-12">
               <TemporadaContribuicao
                 textos={{
-                  kicker: t('contribuicao.kicker'),
+                  kicker: kickerTemporada,
                   titulo: t('contribuicao.titulo'),
-                  lead1: t('contribuicao.lead1'),
+                  lead1: leadTemporada,
                   lead2: t('contribuicao.lead2'),
                   premio: t('contribuicao.premio'),
                   medalha: t('contribuicao.medalha'),
