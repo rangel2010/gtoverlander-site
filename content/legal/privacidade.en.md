@@ -76,6 +76,8 @@ We collect the following personal data, grouped by purpose:
 
   - Unique device identifiers (when applicable)
 
+  - Advertising identifier of the device (Android), collected only with the User's consent
+
   - Access logs (date, time, page accessed)
 
   - Application usage and performance data (error telemetry, performance metrics)
@@ -121,6 +123,7 @@ Each type of personal data processing has a specific legal basis under art. 7º 
 | Security and fraud prevention                         | Technical, usage             | Legitimate interest (art. 7º, IX)               |
 | Help Overlander (recording of messages and location)  | Geolocation, communication   | Performance of a contract + legitimate interest |
 | Response to a court order                             | All                          | Legal obligation (art. 7º, II)                  |
+| Ad measurement in the Android app                     | Advertising identifier and anonymous installation identifier; occurrence of installation and of subscription | Consent (art. 7º, I) |
 
 ## 4. Data Sharing
 
@@ -132,7 +135,7 @@ GT shares personal data with third parties only when strictly necessary to opera
 
   - Apple (App Store) and Google (Google Play) — contracting, billing, renewal and refund of the subscriptions made in the application.
 
-  - RevenueCat — management of the subscriptions contracted in the stores (informs GT of the Plan contracted and the status of the subscription).
+  - RevenueCat — management of the subscriptions contracted in the stores (informs GT of the Plan contracted and the status of the subscription). If you allow ad measurement in the Android app (see section 4.5), RevenueCat also passes the occurrence of the subscription on to Meta.
 
   - Asaas — payment gateway for the Business Account services contracted through the website (card and PIX processing, issuance of charges).
 
@@ -168,9 +171,17 @@ GT shares personal data with third parties only when strictly necessary to opera
 
   - Establishments with a Business Account, upon receiving an expression of interest from a User (e.g., a click on "learn more" about the featured point), receive anonymized information on the geographic origin of the interest, without direct identification of the User, except when the User themselves opts for direct contact.
 
+### 4.5. Ad Measurement — Meta
+
+If you allow it, in the Android app, we share with Meta Platforms, Inc. (Instagram and Facebook) your device's advertising identifier and an anonymous installation identifier, together with the information that the app was installed and, where applicable, that a subscription was purchased. Meta uses this data to measure the results of our ads and to target them, and also processes it under its own data policy. We do not send your name, your email, your routes or your location. Without your permission, none of this is sent. You can withdraw your permission at any time in Profile → Privacy → Ad measurement.
+
+On the iPhone and on the website, no data is sent to Meta.
+
 ## 5. International Data Transfer
 
 Some of our data processing Processors (notably Microsoft Azure, Google, Apple, RevenueCat, Sendgrid, Brevo, Vercel) process data on servers located in other countries, especially in the United States.
+
+With your consent, in the Android app, the data described in section 4.5 is also sent to Meta Platforms, Inc., in the United States. This transfer only happens if you allow it, and stops when you withdraw your permission.
 
 When an international transfer occurs, we ensure that the recipient:
 
@@ -257,13 +268,17 @@ We will respond to your request within 15 (fifteen) business days, which may be 
 
 For deletion of the Account, there is a direct flow available at Settings → Account → Delete my account.
 
+Permission for ad measurement in the Android app can be withdrawn in the app itself, under Profile → Privacy, without having to send a request by email.
+
 ## 9. Cookies and Similar Technologies
 
 The Platform uses cookies and similar technologies only to the extent strictly necessary for the operation of the services, for maintaining the session of the authenticated User and for collecting aggregated and anonymous usage metrics.
 
 For usage analysis, we use the Vercel Web Analytics tool, which operates in a cookieless manner — it does not track individuals, does not create profiles and does not share data with third parties for advertising purposes.
 
-We do not use behavioral advertising cookies, social network pixels for retargeting or other invasive technologies. Should this change, this Policy will be updated and the User will be notified.
+On the website, we do not use behavioral advertising cookies, social network pixels for retargeting or other invasive technologies. Should this change, this Policy will be updated and the User will be notified.
+
+In the Android app, ad measurement with Meta only happens with your permission and is described in section 4.5.
 
 ## 10. Children and Adolescents
 
@@ -299,4 +314,4 @@ For any question, request or complaint related to this Policy or to the processi
 
 You also have the right to file a complaint with the Autoridade Nacional de Proteção de Dados (ANPD), through the official channels available at www.gov.br/anpd.
 
-**Last updated:** November 2026 — Version 1.3 (subscriptions are now described as billed by the app stores).
+**Last updated:** December 2026 — Version 1.4 (ad measurement with Meta in the Android app, subject to consent).

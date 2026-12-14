@@ -76,6 +76,8 @@ Recopilamos los siguientes datos personales, agrupados por finalidad:
 
   - Identificadores únicos del dispositivo (cuando corresponda)
 
+  - Identificador de publicidad del dispositivo (Android), recopilado solo con el consentimiento del Usuario
+
   - Logs de acceso (fecha, hora, página a la que se accedió)
 
   - Datos de uso y rendimiento de la aplicación (telemetría de errores, métricas de rendimiento)
@@ -121,6 +123,7 @@ Cada tipo de tratamiento de dato personal tiene una base legal específica confo
 | Seguridad y prevención del fraude                             | Técnicos, uso                 | Interés legítimo (art. 7º, IX)               |
 | Help Overlander (registro de mensajes y ubicación)            | Geolocalización, comunicación | Ejecución de contrato + interés legítimo     |
 | Respuesta a orden judicial                                    | Todos                         | Obligación legal (art. 7º, II)               |
+| Medición de anuncios en la app Android                        | Identificador de publicidad e identificador anónimo de la instalación; ocurrencia de instalación y de suscripción | Consentimiento (art. 7º, I) |
 
 ## 4. Compartición de Datos
 
@@ -132,7 +135,7 @@ GT comparte datos personales con terceros solo cuando es estrictamente necesario
 
   - Apple (App Store) y Google (Google Play) — contratación, cobro, renovación y reembolso de las suscripciones hechas en la aplicación.
 
-  - RevenueCat — gestión de las suscripciones contratadas en las tiendas (informa a GT el Plan contratado y el estado de la suscripción).
+  - RevenueCat — gestión de las suscripciones contratadas en las tiendas (informa a GT el Plan contratado y el estado de la suscripción). Si permites la medición de anuncios en la app Android (ver sección 4.5), RevenueCat también transmite a Meta la ocurrencia de la suscripción.
 
   - Asaas — pasarela de pago de los servicios de la Cuenta Business contratados por el sitio (procesamiento de tarjeta y PIX, emisión de cobros).
 
@@ -168,9 +171,17 @@ GT comparte datos personales con terceros solo cuando es estrictamente necesario
 
   - Los establecimientos con Cuenta Business, al recibir una manifestación de interés de un Usuario (ej.: clic en "saber más" sobre el punto destacado), reciben información anonimizada del origen geográfico del interés, sin identificación directa del Usuario, salvo cuando el propio Usuario opte por el contacto directo.
 
+### 4.5. Medición de Anuncios — Meta
+
+Si lo permites, en la app Android, compartimos con Meta Platforms, Inc. (Instagram y Facebook) el identificador de publicidad de tu dispositivo y un identificador anónimo de la instalación, junto con la información de que la app fue instalada y, si corresponde, de que se contrató una suscripción. Meta usa estos datos para medir el resultado de nuestros anuncios y para dirigirlos, y también los trata conforme a su propia política de datos. No enviamos tu nombre, tu correo electrónico, tus rutas ni tu ubicación. Sin tu permiso, nada de esto se envía. Puedes retirar el permiso en cualquier momento en Perfil → Privacidad → Medición de anuncios.
+
+En el iPhone y en el sitio, no se envía ningún dato a Meta.
+
 ## 5. Transferencia Internacional de Datos
 
 Algunos de nuestros Operadores de tratamiento (en particular Microsoft Azure, Google, Apple, RevenueCat, Sendgrid, Brevo, Vercel) procesan datos en servidores ubicados en otros países, especialmente en Estados Unidos.
+
+Con tu consentimiento, en la app Android, los datos descritos en la sección 4.5 se envían también a Meta Platforms, Inc., en Estados Unidos. Esta transferencia solo ocurre si lo permites, y deja de ocurrir cuando retiras el permiso.
 
 Cuando ocurre una transferencia internacional, garantizamos que el destinatario:
 
@@ -257,13 +268,17 @@ Responderemos tu solicitud en hasta 15 (quince) días hábiles, pudiendo prorrog
 
 Para la eliminación de la Cuenta, hay un flujo directo disponible en Configuración → Cuenta → Eliminar mi cuenta.
 
+El permiso para la medición de anuncios en la app Android se puede retirar en la propia app, en Perfil → Privacidad, sin necesidad de enviar una solicitud por correo electrónico.
+
 ## 9. Cookies y Tecnologías Similares
 
 La Plataforma utiliza cookies y tecnologías similares solo en lo estrictamente necesario para el funcionamiento de los servicios, el mantenimiento de la sesión del Usuario autenticado y la recopilación de métricas agregadas y anónimas de uso.
 
 Para el análisis de uso, utilizamos la herramienta Vercel Web Analytics, que opera de forma cookieless — no rastrea individuos, no crea perfiles y no comparte datos con terceros para fines publicitarios.
 
-No utilizamos cookies de publicidad comportamental, píxeles de redes sociales para retargeting ni otras tecnologías invasivas. En caso de que esto llegue a cambiar, esta Política será actualizada y el Usuario será notificado.
+En el sitio, no utilizamos cookies de publicidad comportamental, píxeles de redes sociales para retargeting ni otras tecnologías invasivas. En caso de que esto llegue a cambiar, esta Política será actualizada y el Usuario será notificado.
+
+En la app Android, la medición de anuncios con Meta solo ocurre con tu permiso y está descrita en la sección 4.5.
 
 ## 10. Niños y Adolescentes
 
@@ -299,4 +314,4 @@ Para cualquier duda, solicitud o reclamación relacionada con esta Política o c
 
 También tienes derecho a presentar reclamación ante la Autoridade Nacional de Proteção de Dados (ANPD), por los canales oficiales disponibles en www.gov.br/anpd.
 
-**Última actualización:** noviembre de 2026 — Versión 1.3 (las suscripciones pasan a describirse como cobradas por las tiendas de aplicaciones).
+**Última actualización:** diciembre de 2026 — Versión 1.4 (medición de anuncios con Meta en la app Android, mediante consentimiento).
