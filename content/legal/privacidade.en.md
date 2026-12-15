@@ -76,7 +76,7 @@ We collect the following personal data, grouped by purpose:
 
   - Unique device identifiers (when applicable)
 
-  - Advertising identifier of the device (Android), collected only with the User's consent
+  - Advertising identifier of the device, used for ad measurement (section 4.5), which is on by default and can be turned off.
 
   - Access logs (date, time, page accessed)
 
@@ -123,7 +123,7 @@ Each type of personal data processing has a specific legal basis under art. 7º 
 | Security and fraud prevention                         | Technical, usage             | Legitimate interest (art. 7º, IX)               |
 | Help Overlander (recording of messages and location)  | Geolocation, communication   | Performance of a contract + legitimate interest |
 | Response to a court order                             | All                          | Legal obligation (art. 7º, II)                  |
-| Ad measurement in the Android app                     | Advertising identifier and anonymous installation identifier; occurrence of installation and of subscription | Consent (art. 7º, I) |
+| Ad measurement | Advertising identifier and anonymous installation identifier; occurrence of installation and of subscription | Legitimate interest (art. 7º, IX), with the right to object (art. 18, § 2º) |
 
 ## 4. Data Sharing
 
@@ -135,7 +135,7 @@ GT shares personal data with third parties only when strictly necessary to opera
 
   - Apple (App Store) and Google (Google Play) — contracting, billing, renewal and refund of the subscriptions made in the application.
 
-  - RevenueCat — management of the subscriptions contracted in the stores (informs GT of the Plan contracted and the status of the subscription). If you allow ad measurement in the Android app (see section 4.5), RevenueCat also passes the occurrence of the subscription on to Meta.
+  - RevenueCat — management of the subscriptions contracted in the stores (informs GT of the Plan contracted and the status of the subscription). While ad measurement is on (see section 4.5), RevenueCat also passes the occurrence of the subscription on to Meta.
 
   - Asaas — payment gateway for the Business Account services contracted through the website (card and PIX processing, issuance of charges).
 
@@ -173,15 +173,19 @@ GT shares personal data with third parties only when strictly necessary to opera
 
 ### 4.5. Ad Measurement — Meta
 
-If you allow it, in the Android app, we share with Meta Platforms, Inc. (Instagram and Facebook) your device's advertising identifier and an anonymous installation identifier, together with the information that the app was installed and, where applicable, that a subscription was purchased. Meta uses this data to measure the results of our ads and to target them, and also processes it under its own data policy. We do not send your name, your email, your routes or your location. Without your permission, none of this is sent. You can withdraw your permission at any time in Profile → Privacy → Ad measurement.
+To know which ads bring in new users, the app tells Meta Platforms, Inc. (Instagram and Facebook) that it was installed and, where applicable, that a subscription was purchased, together with the device's advertising identifier and an anonymous installation identifier. Meta uses this data to measure the results of our ads and to target them, and also processes it under its own data policy. We do not send your name, your email, your routes or your location.
 
-On the iPhone and on the website, no data is sent to Meta.
+On Android, measurement is on by default. You are told about it when you create your account, with a switch on that same screen, and you can turn it off at any time in Profile → Privacy → Ad measurement. When it is off, nothing is sent and no feature of the app changes.
+
+On the iPhone, measurement only exists in the app versions that include this feature and depends on the system's own tracking permission (Apple's prompt). Without that permission, Meta only receives aggregated measurement, without the advertising identifier.
+
+On the website, no data is sent to Meta.
 
 ## 5. International Data Transfer
 
 Some of our data processing Processors (notably Microsoft Azure, Google, Apple, RevenueCat, Sendgrid, Brevo, Vercel) process data on servers located in other countries, especially in the United States.
 
-With your consent, in the Android app, the data described in section 4.5 is also sent to Meta Platforms, Inc., in the United States. This transfer only happens if you allow it, and stops when you withdraw your permission.
+While ad measurement is on, the data described in section 4.5 is also sent to Meta Platforms, Inc., in the United States. This stops when you turn it off.
 
 When an international transfer occurs, we ensure that the recipient:
 
@@ -268,7 +272,7 @@ We will respond to your request within 15 (fifteen) business days, which may be 
 
 For deletion of the Account, there is a direct flow available at Settings → Account → Delete my account.
 
-Permission for ad measurement in the Android app can be withdrawn in the app itself, under Profile → Privacy, without having to send a request by email.
+Ad measurement can be turned off in the app itself, under Profile → Privacy, without having to send a request by email.
 
 ## 9. Cookies and Similar Technologies
 
@@ -278,7 +282,7 @@ For usage analysis, we use the Vercel Web Analytics tool, which operates in a co
 
 On the website, we do not use behavioral advertising cookies, social network pixels for retargeting or other invasive technologies. Should this change, this Policy will be updated and the User will be notified.
 
-In the Android app, ad measurement with Meta only happens with your permission and is described in section 4.5.
+In the app, ad measurement with Meta is described in section 4.5.
 
 ## 10. Children and Adolescents
 
@@ -314,4 +318,4 @@ For any question, request or complaint related to this Policy or to the processi
 
 You also have the right to file a complaint with the Autoridade Nacional de Proteção de Dados (ANPD), through the official channels available at www.gov.br/anpd.
 
-**Last updated:** December 2026 — Version 1.4 (ad measurement with Meta in the Android app, subject to consent).
+**Last updated:** December 2026 — Version 1.5 (ad measurement with Meta on by default, with the right to turn it off).

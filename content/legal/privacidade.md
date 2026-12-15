@@ -76,7 +76,7 @@ Coletamos os seguintes dados pessoais, agrupados por finalidade:
 
   - Identificadores únicos do dispositivo (quando aplicável)
 
-  - Identificador de publicidade do aparelho (Android), coletado apenas com o consentimento do Usuário
+  - Identificador de publicidade do aparelho, usado na medição de anúncios (seção 4.5), que vem ligada por padrão e pode ser desligada.
 
   - Logs de acesso (data, hora, página acessada)
 
@@ -123,7 +123,7 @@ Cada tipo de tratamento de dado pessoal tem uma base legal específica conforme 
 | Segurança e prevenção a fraude                        | Técnicos, uso               | Legítimo interesse (art. 7º, IX)          |
 | Help Overlander (registro de mensagens e localização) | Geolocalização, comunicação | Execução de contrato + legítimo interesse |
 | Resposta a ordem judicial                             | Todos                       | Obrigação legal (art. 7º, II)             |
-| Medição de anúncios no app Android                    | Identificador de publicidade e identificador anônimo da instalação; ocorrência de instalação e de assinatura | Consentimento (art. 7º, I) |
+| Medição de anúncios | Identificador de publicidade e identificador anônimo da instalação; ocorrência de instalação e de assinatura | Legítimo interesse (art. 7º, IX), com direito de oposição (art. 18, § 2º) |
 
 ## 4. Compartilhamento de Dados
 
@@ -135,7 +135,7 @@ A GT compartilha dados pessoais apenas com terceiros quando estritamente necess�
 
   - Apple (App Store) e Google (Google Play) — contratação, cobrança, renovação e reembolso das assinaturas feitas no aplicativo.
 
-  - RevenueCat — gestão das assinaturas contratadas nas lojas (informa à GT o Plano contratado e a situação da assinatura). Se você permitir a medição de anúncios no app Android (ver seção 4.5), a RevenueCat também repassa à Meta a ocorrência da assinatura.
+  - RevenueCat — gestão das assinaturas contratadas nas lojas (informa à GT o Plano contratado e a situação da assinatura). Enquanto a medição de anúncios estiver ligada (ver seção 4.5), a RevenueCat também repassa à Meta a ocorrência da assinatura.
 
   - Asaas — gateway de pagamento dos serviços da Conta Business contratados pelo site (processamento de cartão e PIX, emissão de cobranças).
 
@@ -173,15 +173,19 @@ A GT compartilha dados pessoais apenas com terceiros quando estritamente necess�
 
 ### 4.5. Medição de Anúncios — Meta
 
-Se você permitir, no app Android, compartilhamos com a Meta Platforms, Inc. (Instagram e Facebook) o identificador de publicidade do seu aparelho e um identificador anônimo da instalação, junto com a informação de que o app foi instalado e, se for o caso, de que uma assinatura foi contratada. A Meta usa esses dados para medir o resultado dos nossos anúncios e para direcioná-los, e os trata também conforme a política de dados dela. Não enviamos seu nome, seu e-mail, suas rotas nem sua localização. Sem a sua permissão, nada disso é enviado. Você pode retirar a permissão a qualquer momento em Perfil → Privacidade → Medição de anúncios.
+Para saber quais anúncios trazem novos usuários, o app informa à Meta Platforms, Inc. (Instagram e Facebook) que foi instalado e, se for o caso, que uma assinatura foi contratada, junto com o identificador de publicidade do aparelho e um identificador anônimo da instalação. A Meta usa esses dados para medir o resultado dos nossos anúncios e para direcioná-los, e os trata também conforme a política de dados dela. Não enviamos seu nome, seu e-mail, suas rotas nem sua localização.
 
-No iPhone e no site, nenhum dado é enviado à Meta.
+No Android, a medição vem ligada. Você é avisado ao criar a conta, com um interruptor na própria tela, e pode desligar a qualquer momento em Perfil → Privacidade → Medição de anúncios. Desligada, nada é enviado, e nenhuma função do app muda.
+
+No iPhone, a medição só existe nas versões do app que trazem esse recurso e depende da permissão de rastreamento do próprio sistema (o aviso da Apple). Sem essa permissão, a Meta recebe apenas medição agregada, sem o identificador de publicidade.
+
+No site, nenhum dado é enviado à Meta.
 
 ## 5. Transferência Internacional de Dados
 
 Alguns dos nossos Operadores de tratamento (notadamente Microsoft Azure, Google, Apple, RevenueCat, Sendgrid, Brevo, Vercel) processam dados em servidores localizados em outros países, especialmente nos Estados Unidos.
 
-Com o seu consentimento, no app Android, os dados descritos na seção 4.5 são enviados também à Meta Platforms, Inc., nos Estados Unidos. Essa transferência só ocorre se você permitir, e deixa de ocorrer quando você retira a permissão.
+Enquanto a medição de anúncios estiver ligada, os dados descritos na seção 4.5 são enviados também à Meta Platforms, Inc., nos Estados Unidos. Isso deixa de ocorrer quando você a desliga.
 
 Quando ocorre transferência internacional, garantimos que o destinatário:
 
@@ -268,7 +272,7 @@ Responderemos sua solicitação em até 15 (quinze) dias úteis, podendo ser pro
 
 Para exclusão da Conta, há fluxo direto disponível em Configurações → Conta → Excluir minha conta.
 
-A permissão para a medição de anúncios no app Android pode ser retirada no próprio app, em Perfil → Privacidade, sem precisar enviar pedido por e-mail.
+A medição de anúncios pode ser desligada no próprio app, em Perfil → Privacidade, sem precisar enviar pedido por e-mail.
 
 ## 9. Cookies e Tecnologias Semelhantes
 
@@ -278,7 +282,7 @@ Para análise de uso, utilizamos a ferramenta Vercel Web Analytics, que opera de
 
 No site, não utilizamos cookies de publicidade comportamental, pixels de redes sociais para retargeting ou outras tecnologias invasivas. Caso isso venha a mudar, esta Política será atualizada e o Usuário será notificado.
 
-No app Android, a medição de anúncios com a Meta só acontece com a sua permissão e está descrita na seção 4.5.
+No app, a medição de anúncios com a Meta está descrita na seção 4.5.
 
 ## 10. Crianças e Adolescentes
 
@@ -314,4 +318,4 @@ Para qualquer dúvida, solicitação ou reclamação relacionada a esta Polític
 
 Você também tem direito de apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD), pelos canais oficiais disponíveis em www.gov.br/anpd.
 
-**Última atualização:** Dezembro de 2026 — Versão 1.4 (medição de anúncios com a Meta no app Android, mediante consentimento).
+**Última atualização:** Dezembro de 2026 — Versão 1.5 (medição de anúncios com a Meta ligada por padrão, com direito de desligar).
