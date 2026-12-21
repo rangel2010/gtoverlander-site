@@ -60,6 +60,8 @@ Recopilamos los siguientes datos personales, agrupados por finalidad:
 
   - Logros, XP, niveles y clasificaciones en GT Explorer
 
+  - **Uso de la aplicación:** las pantallas que abres y acciones como descargar un mapa, trazar una ruta o ver un plan, con fecha y hora, la versión de la app y el sistema del dispositivo. Después de que la aplicación muestra el aviso de medición, estos registros quedan vinculados a tu cuenta; antes de eso, o si lo desactivas, se cuentan sin identificarte. No registramos lo que escribes ni tu ubicación en esta medición. Los registros vinculados a la cuenta se guardan hasta 400 días, no se envían a terceros, aparecen en la exportación de tus datos y pierden el vínculo contigo cuando desactivas la medición o eliminas la cuenta.
+
 ### 2.3. Datos de Geolocalización
 
   - Ubicación aproximada por IP (a la que se accede cuando abres la Plataforma)
@@ -124,6 +126,9 @@ Cada tipo de tratamiento de dato personal tiene una base legal específica confo
 | Help Overlander (registro de mensajes y ubicación)            | Geolocalización, comunicación | Ejecución de contrato + interés legítimo     |
 | Respuesta a orden judicial                                    | Todos                         | Obligación legal (art. 7º, II)               |
 | Medición de anuncios | Identificador de publicidad e identificador anónimo de la instalación; ocurrencia de instalación y de suscripción | Interés legítimo (art. 7º, IX), con derecho de oposición (art. 18, § 2º) |
+| Mejora del producto | Uso de la aplicación | Interés legítimo (art. 7º, IX), con derecho de oposición (art. 18, § 2º) |
+
+**Mejora del producto:** usamos los registros de uso para encontrar fallos y decidir qué mejorar, con base en nuestro interés legítimo. Puedes desactivarlo en cualquier momento en la aplicación, en Perfil → Privacidad, sin perder ninguna función.
 
 ## 4. Compartición de Datos
 
@@ -211,6 +216,7 @@ Mantenemos tus datos personales solo por el tiempo necesario para las finalidade
 | Mensajes de Help Overlander          | 12 meses (para fines de investigación de incidentes)                                                      |
 | Datos de geolocalización precisa     | Solo durante la sesión activa, salvo el historial vinculado a registros que optes por guardar             |
 | Datos de marketing (consentimiento)  | Hasta la revocación del consentimiento                                                                    |
+| Registros de uso de la aplicación vinculados a la cuenta | Hasta 400 días, o hasta que desactives la medición o elimines la cuenta |
 
 Tras el término de los plazos, los datos son eliminados o anonimizados de forma irreversible.
 
@@ -276,7 +282,7 @@ La medición de anuncios se puede desactivar en la propia app, en Perfil → Pri
 
 ## 9. Cookies y Tecnologías Similares
 
-La Plataforma utiliza cookies y tecnologías similares solo en lo estrictamente necesario para el funcionamiento de los servicios, el mantenimiento de la sesión del Usuario autenticado y la recopilación de métricas agregadas y anónimas de uso.
+La Plataforma utiliza cookies y tecnologías similares solo en lo estrictamente necesario para el funcionamiento de los servicios, el mantenimiento de la sesión del Usuario autenticado y la recopilación de métricas agregadas y anónimas de uso. En la aplicación, la medición de uso está descrita en la sección 2.2.
 
 Para el análisis de uso, utilizamos la herramienta Vercel Web Analytics, que opera de forma cookieless — no rastrea individuos, no crea perfiles y no comparte datos con terceros para fines publicitarios.
 
@@ -318,4 +324,4 @@ Para cualquier duda, solicitud o reclamación relacionada con esta Política o c
 
 También tienes derecho a presentar reclamación ante la Autoridade Nacional de Proteção de Dados (ANPD), por los canales oficiales disponibles en www.gov.br/anpd.
 
-**Última actualización:** diciembre de 2026 — Versión 1.5 (medición de anuncios con Meta activada por defecto, con derecho a desactivarla).
+**Última actualización:** 21 de diciembre de 2026 — Versión 1.6 (medición de uso de la aplicación vinculada a la cuenta, con derecho a desactivarla).

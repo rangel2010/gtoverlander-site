@@ -60,6 +60,8 @@ We collect the following personal data, grouped by purpose:
 
   - Achievements, XP, levels and rankings in GT Explorer
 
+  - **App usage:** the screens you open and actions such as downloading a map, planning a route or viewing a plan, with date and time, the app version and the device's operating system. After the app shows the measurement notice, these records are linked to your account; before that, or if you turn it off, they are counted without identifying you. We do not record what you type or your location in this measurement. Records linked to your account are kept for up to 400 days, are not sent to third parties, appear in your data export, and lose the link to you when you turn measurement off or delete your account.
+
 ### 2.3. Geolocation Data
 
   - Approximate location by IP (accessed when you open the Platform)
@@ -124,6 +126,9 @@ Each type of personal data processing has a specific legal basis under art. 7º 
 | Help Overlander (recording of messages and location)  | Geolocation, communication   | Performance of a contract + legitimate interest |
 | Response to a court order                             | All                          | Legal obligation (art. 7º, II)                  |
 | Ad measurement | Advertising identifier and anonymous installation identifier; occurrence of installation and of subscription | Legitimate interest (art. 7º, IX), with the right to object (art. 18, § 2º) |
+| Product improvement | App usage | Legitimate interest (art. 7º, IX), with the right to object (art. 18, § 2º) |
+
+**Product improvement:** we use usage records to find faults and decide what to improve, based on our legitimate interest. You can turn it off at any time in the app, under Profile → Privacy, without losing any feature.
 
 ## 4. Data Sharing
 
@@ -211,6 +216,7 @@ We keep your personal data only for the time necessary for the purposes for whic
 | Help Overlander messages           | 12 months (for incident investigation purposes)                                              |
 | Precise geolocation data           | Only during the active session, except for history linked to records that you choose to save |
 | Marketing data (consent)           | Until consent is revoked                                                                     |
+| App usage records linked to the account | Up to 400 days, or until you turn measurement off or delete your account |
 
 After the periods end, the data is deleted or irreversibly anonymized.
 
@@ -276,7 +282,7 @@ Ad measurement can be turned off in the app itself, under Profile → Privacy, w
 
 ## 9. Cookies and Similar Technologies
 
-The Platform uses cookies and similar technologies only to the extent strictly necessary for the operation of the services, for maintaining the session of the authenticated User and for collecting aggregated and anonymous usage metrics.
+The Platform uses cookies and similar technologies only to the extent strictly necessary for the operation of the services, for maintaining the session of the authenticated User and for collecting aggregated and anonymous usage metrics. In the app, usage measurement is described in section 2.2.
 
 For usage analysis, we use the Vercel Web Analytics tool, which operates in a cookieless manner — it does not track individuals, does not create profiles and does not share data with third parties for advertising purposes.
 
@@ -318,4 +324,4 @@ For any question, request or complaint related to this Policy or to the processi
 
 You also have the right to file a complaint with the Autoridade Nacional de Proteção de Dados (ANPD), through the official channels available at www.gov.br/anpd.
 
-**Last updated:** December 2026 — Version 1.5 (ad measurement with Meta on by default, with the right to turn it off).
+**Last updated:** December 21, 2026 — Version 1.6 (app usage measurement linked to the account, with the right to turn it off).

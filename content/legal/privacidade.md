@@ -60,6 +60,8 @@ Coletamos os seguintes dados pessoais, agrupados por finalidade:
 
   - Conquistas, XP, níveis e classificações no GT Explorer
 
+  - **Uso do aplicativo:** as telas que você abre e ações como baixar um mapa, traçar uma rota ou ver um plano, com data e hora, a versão do app e o sistema do aparelho. Depois que o aplicativo mostra o aviso de medição, esses registros ficam ligados à sua conta; antes disso, ou se você desligar, são contados sem identificar você. Não registramos o que você digita nem a sua localização nessa medição. Os registros ligados à conta ficam por até 400 dias, não são enviados a terceiros, aparecem na exportação dos seus dados e perdem o vínculo com você quando você desliga a medição ou exclui a conta.
+
 ### 2.3. Dados de Geolocalização
 
   - Localização aproximada por IP (acessada quando você abre a Plataforma)
@@ -124,6 +126,9 @@ Cada tipo de tratamento de dado pessoal tem uma base legal específica conforme 
 | Help Overlander (registro de mensagens e localização) | Geolocalização, comunicação | Execução de contrato + legítimo interesse |
 | Resposta a ordem judicial                             | Todos                       | Obrigação legal (art. 7º, II)             |
 | Medição de anúncios | Identificador de publicidade e identificador anônimo da instalação; ocorrência de instalação e de assinatura | Legítimo interesse (art. 7º, IX), com direito de oposição (art. 18, § 2º) |
+| Melhoria do produto | Uso do aplicativo | Legítimo interesse (art. 7º, IX), com direito de oposição (art. 18, § 2º) |
+
+**Melhoria do produto:** usamos os registros de uso para encontrar falhas e decidir o que melhorar, com base no nosso legítimo interesse. Você pode desligar a qualquer momento no aplicativo, em Perfil → Privacidade, sem perder nenhuma função.
 
 ## 4. Compartilhamento de Dados
 
@@ -211,6 +216,7 @@ Mantemos seus dados pessoais apenas pelo tempo necessário às finalidades para 
 | Mensagens do Help Overlander       | 12 meses (para fins de investigação de incidentes)                                             |
 | Dados de geolocalização precisa    | Apenas durante a sessão ativa, salvo histórico vinculado a registros que você optar por salvar |
 | Dados de marketing (consentimento) | Até a revogação do consentimento                                                               |
+| Registros de uso do aplicativo ligados à conta | Até 400 dias, ou até você desligar a medição ou excluir a conta |
 
 Após o término dos prazos, os dados são eliminados ou anonimizados de forma irreversível.
 
@@ -276,7 +282,7 @@ A medição de anúncios pode ser desligada no próprio app, em Perfil → Priva
 
 ## 9. Cookies e Tecnologias Semelhantes
 
-A Plataforma utiliza cookies e tecnologias similares apenas o estritamente necessário ao funcionamento dos serviços, à manutenção da sessão do Usuário autenticado e à coleta de métricas agregadas e anônimas de uso.
+A Plataforma utiliza cookies e tecnologias similares apenas o estritamente necessário ao funcionamento dos serviços, à manutenção da sessão do Usuário autenticado e à coleta de métricas agregadas e anônimas de uso. No aplicativo, a medição de uso está descrita na seção 2.2.
 
 Para análise de uso, utilizamos a ferramenta Vercel Web Analytics, que opera de forma cookieless — não rastreia indivíduos, não cria perfis e não compartilha dados com terceiros para fins publicitários.
 
@@ -318,4 +324,4 @@ Para qualquer dúvida, solicitação ou reclamação relacionada a esta Polític
 
 Você também tem direito de apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD), pelos canais oficiais disponíveis em www.gov.br/anpd.
 
-**Última atualização:** Dezembro de 2026 — Versão 1.5 (medição de anúncios com a Meta ligada por padrão, com direito de desligar).
+**Última atualização:** 21 de dezembro de 2026 — Versão 1.6 (medição de uso do aplicativo ligada à conta, com direito de desligar).
