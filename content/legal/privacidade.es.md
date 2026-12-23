@@ -60,7 +60,7 @@ Recopilamos los siguientes datos personales, agrupados por finalidad:
 
   - Logros, XP, niveles y clasificaciones en GT Explorer
 
-  - **Uso de la aplicación:** las pantallas que abres y acciones como descargar un mapa, trazar una ruta o ver un plan, con fecha y hora, la versión de la app y el sistema del dispositivo. Después de que la aplicación muestra el aviso de medición, estos registros quedan vinculados a tu cuenta; antes de eso, o si lo desactivas, se cuentan sin identificarte. No registramos lo que escribes ni tu ubicación en esta medición. Los registros vinculados a la cuenta se guardan hasta 400 días, no se envían a terceros, aparecen en la exportación de tus datos y pierden el vínculo contigo cuando desactivas la medición o eliminas la cuenta.
+  - **Uso de la aplicación:** las pantallas que abres y acciones como descargar un mapa, trazar una ruta o ver un plan, con fecha y hora, la versión de la app y el sistema del dispositivo. Estos registros quedan vinculados a tu cuenta, salvo que lo desactives en Perfil → Privacidad → Uso vinculado a mi cuenta; desactivados, o antes de que inicies sesión, se cuentan sin identificarte. No registramos lo que escribes ni tu ubicación en esta medición. Los registros vinculados a la cuenta se conservan hasta 400 días, no se envían a terceros, aparecen en la exportación de tus datos y pierden el vínculo contigo cuando desactivas la medición o eliminas la cuenta.
 
 ### 2.3. Datos de Geolocalización
 
@@ -180,11 +180,7 @@ GT comparte datos personales con terceros solo cuando es estrictamente necesario
 
 Para saber qué anuncios traen nuevos usuarios, la app le informa a Meta Platforms, Inc. (Instagram y Facebook) que fue instalada y, si corresponde, que se contrató una suscripción, junto con el identificador de publicidad del dispositivo y un identificador anónimo de la instalación. Meta usa estos datos para medir el resultado de nuestros anuncios y para dirigirlos, y también los trata conforme a su propia política de datos. No enviamos tu nombre, tu correo electrónico, tus rutas ni tu ubicación.
 
-En Android, la medición viene activada. Se te avisa al crear la cuenta, con un interruptor en esa misma pantalla, y puedes desactivarla en cualquier momento en Perfil → Privacidad → Medición de anuncios. Desactivada, no se envía nada y ninguna función de la app cambia.
-
-En el iPhone, la medición solo existe en las versiones de la app que traen este recurso y depende del permiso de rastreo del propio sistema (el aviso de Apple). Sin ese permiso, Meta recibe solo medición agregada, sin el identificador de publicidad.
-
-En el sitio, no se envía ningún dato a Meta.
+La medición viene activada desde la primera apertura de la aplicación, y puedes desactivarla en cualquier momento en Perfil → Privacidad → Medición de anuncios. En iPhone, el envío del identificador de publicidad depende del permiso de rastreo del propio sistema (el aviso de Apple, mostrado en la primera apertura); sin ese permiso, Meta recibe solo medición agregada, sin el identificador de publicidad. Desactivada, no se envía nada y ninguna función de la aplicación cambia. En este sitio web no se envía ningún dato a Meta.
 
 ## 5. Transferencia Internacional de Datos
 
@@ -324,4 +320,4 @@ Para cualquier duda, solicitud o reclamación relacionada con esta Política o c
 
 También tienes derecho a presentar reclamación ante la Autoridade Nacional de Proteção de Dados (ANPD), por los canales oficiales disponibles en www.gov.br/anpd.
 
-**Última actualización:** 21 de diciembre de 2026 — Versión 1.6 (medición de uso de la aplicación vinculada a la cuenta, con derecho a desactivarla).
+**Última actualización:** 23 de diciembre de 2026 — Versión 1.7 (medición de uso y de anuncios activadas desde la primera apertura de la aplicación, con derecho a desactivarlas).

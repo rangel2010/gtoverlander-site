@@ -60,7 +60,7 @@ We collect the following personal data, grouped by purpose:
 
   - Achievements, XP, levels and rankings in GT Explorer
 
-  - **App usage:** the screens you open and actions such as downloading a map, planning a route or viewing a plan, with date and time, the app version and the device's operating system. After the app shows the measurement notice, these records are linked to your account; before that, or if you turn it off, they are counted without identifying you. We do not record what you type or your location in this measurement. Records linked to your account are kept for up to 400 days, are not sent to third parties, appear in your data export, and lose the link to you when you turn measurement off or delete your account.
+  - **App usage:** the screens you open and actions such as downloading a map, planning a route or viewing a plan, with date and time, the app version and the device's operating system. These records are linked to your account unless you turn this off in Profile → Privacy → Usage linked to my account; when off, or before you sign in, they are counted without identifying you. We do not record what you type or your location in this measurement. Records linked to your account are kept for up to 400 days, are not sent to third parties, appear in your data export, and lose the link to you when you turn the measurement off or delete your account.
 
 ### 2.3. Geolocation Data
 
@@ -180,11 +180,7 @@ GT shares personal data with third parties only when strictly necessary to opera
 
 To know which ads bring in new users, the app tells Meta Platforms, Inc. (Instagram and Facebook) that it was installed and, where applicable, that a subscription was purchased, together with the device's advertising identifier and an anonymous installation identifier. Meta uses this data to measure the results of our ads and to target them, and also processes it under its own data policy. We do not send your name, your email, your routes or your location.
 
-On Android, measurement is on by default. You are told about it when you create your account, with a switch on that same screen, and you can turn it off at any time in Profile → Privacy → Ad measurement. When it is off, nothing is sent and no feature of the app changes.
-
-On the iPhone, measurement only exists in the app versions that include this feature and depends on the system's own tracking permission (Apple's prompt). Without that permission, Meta only receives aggregated measurement, without the advertising identifier.
-
-On the website, no data is sent to Meta.
+Measurement is on from the first time the app is opened, and you can turn it off at any time in Profile → Privacy → Ad measurement. On iPhone, sending the advertising ID depends on the system's own tracking permission (Apple's prompt, shown on first open); without that permission, Meta receives only aggregated measurement, without the advertising ID. When off, nothing is sent and no feature of the app changes. On this website, no data is sent to Meta.
 
 ## 5. International Data Transfer
 
@@ -324,4 +320,4 @@ For any question, request or complaint related to this Policy or to the processi
 
 You also have the right to file a complaint with the Autoridade Nacional de Proteção de Dados (ANPD), through the official channels available at www.gov.br/anpd.
 
-**Last updated:** December 21, 2026 — Version 1.6 (app usage measurement linked to the account, with the right to turn it off).
+**Last updated:** December 23, 2026 — Version 1.7 (usage and ad measurement on from the first time the app is opened, with the right to turn them off).

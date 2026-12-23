@@ -60,7 +60,7 @@ Coletamos os seguintes dados pessoais, agrupados por finalidade:
 
   - Conquistas, XP, níveis e classificações no GT Explorer
 
-  - **Uso do aplicativo:** as telas que você abre e ações como baixar um mapa, traçar uma rota ou ver um plano, com data e hora, a versão do app e o sistema do aparelho. Depois que o aplicativo mostra o aviso de medição, esses registros ficam ligados à sua conta; antes disso, ou se você desligar, são contados sem identificar você. Não registramos o que você digita nem a sua localização nessa medição. Os registros ligados à conta ficam por até 400 dias, não são enviados a terceiros, aparecem na exportação dos seus dados e perdem o vínculo com você quando você desliga a medição ou exclui a conta.
+  - **Uso do aplicativo:** as telas que você abre e ações como baixar um mapa, traçar uma rota ou ver um plano, com data e hora, a versão do app e o sistema do aparelho. Esses registros ficam ligados à sua conta, a não ser que você desligue em Perfil → Privacidade → Uso ligado à minha conta; desligados, ou antes de você entrar na conta, são contados sem identificar você. Não registramos o que você digita nem a sua localização nessa medição. Os registros ligados à conta ficam por até 400 dias, não são enviados a terceiros, aparecem na exportação dos seus dados e perdem o vínculo com você quando você desliga a medição ou exclui a conta.
 
 ### 2.3. Dados de Geolocalização
 
@@ -180,11 +180,7 @@ A GT compartilha dados pessoais apenas com terceiros quando estritamente necess�
 
 Para saber quais anúncios trazem novos usuários, o app informa à Meta Platforms, Inc. (Instagram e Facebook) que foi instalado e, se for o caso, que uma assinatura foi contratada, junto com o identificador de publicidade do aparelho e um identificador anônimo da instalação. A Meta usa esses dados para medir o resultado dos nossos anúncios e para direcioná-los, e os trata também conforme a política de dados dela. Não enviamos seu nome, seu e-mail, suas rotas nem sua localização.
 
-No Android, a medição vem ligada. Você é avisado ao criar a conta, com um interruptor na própria tela, e pode desligar a qualquer momento em Perfil → Privacidade → Medição de anúncios. Desligada, nada é enviado, e nenhuma função do app muda.
-
-No iPhone, a medição só existe nas versões do app que trazem esse recurso e depende da permissão de rastreamento do próprio sistema (o aviso da Apple). Sem essa permissão, a Meta recebe apenas medição agregada, sem o identificador de publicidade.
-
-No site, nenhum dado é enviado à Meta.
+A medição vem ligada desde a primeira abertura do aplicativo, e você pode desligar a qualquer momento em Perfil → Privacidade → Medição de anúncios. No iPhone, o envio do identificador de publicidade depende da permissão de rastreamento do próprio sistema (o aviso da Apple, mostrado na primeira abertura); sem essa permissão, a Meta recebe apenas medição agregada, sem o identificador de publicidade. Desligada, nada é enviado e nenhuma função do aplicativo muda. Neste site, nenhum dado é enviado à Meta.
 
 ## 5. Transferência Internacional de Dados
 
@@ -324,4 +320,4 @@ Para qualquer dúvida, solicitação ou reclamação relacionada a esta Polític
 
 Você também tem direito de apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD), pelos canais oficiais disponíveis em www.gov.br/anpd.
 
-**Última atualização:** 21 de dezembro de 2026 — Versão 1.6 (medição de uso do aplicativo ligada à conta, com direito de desligar).
+**Última atualização:** 23 de dezembro de 2026 — Versão 1.7 (medição de uso e de anúncios ligadas desde a primeira abertura do aplicativo, com direito de desligar).
