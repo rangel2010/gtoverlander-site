@@ -50,6 +50,22 @@ const nextConfig = {
         }))
       ),
 
+      // Convite de Conta Business (23/12/2026): os e-mails para donos de
+      // campings levam gtoverlander.com.br/reivindicar/<código>, mas a página
+      // mora no app. Aqui só encaminha, mantendo o código e os parâmetros.
+      // - Temporário (307), não permanente: o permanente fica guardado no
+      //   navegador de quem clicou, e a página do app pode mudar de endereço.
+      // - Redirecionamento, não rewrite: cadastro, login e sessão precisam
+      //   acontecer no domínio do app.
+      // - O código é pessoal: nada de página própria nem sitemap. Como o
+      //   encaminhamento acontece antes de qualquer página abrir, nenhuma
+      //   medição do site registra o endereço.
+      ...['', '/pt', '/en', '/es'].map((prefix) => ({
+        source: `${prefix}/reivindicar/:token`,
+        destination: 'https://beta.gtoverlander.com.br/reivindicar/:token',
+        permanent: false,
+      })),
+
       // Dicas em vídeo (21/11/2026): a página só listava os Shorts do canal e
       // quase não trazia visita (61 aparições e 2 cliques em 3 meses). Saiu do
       // menu, do rodapé e do sitemap; quem chegar pelo endereço antigo vai
